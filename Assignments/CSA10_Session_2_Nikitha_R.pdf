@@ -1,0 +1,183 @@
+%PDF-1.4
+%ASCII
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4913 >>
+stream
+BT /F2 9 Tf 1 0 0 1 44 804 Tm (SIMATS ENGINEERING | SAVEETHA INSTITUTE OF MEDICAL AND TECHNICAL SCIENCES) Tj ET
+BT /F2 9 Tf 1 0 0 1 44 783 Tm (CSA10 - SOFTWARE ENGINEERING | ASSIGNMENT 1 | SESSION 2) Tj ET
+0.75 0.8 0.88 RG 0.6 w 44 772 m 551 772 l S
+BT /F1 9 Tf 1 0 0 1 44 762 Tm (Nikitha R  |  Register No. 192524021  |  Btech AI&DS) Tj ET
+BT /F2 12 Tf 1 0 0 1 44 747 Tm (Agile-Lean Operating Model and WIP-Limited Board Workflow) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 726 Tm (Student Name: Nikitha R Register Number: 192524021 Branch: Btech AI&DS) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 708 Tm (Case Study: Omnichannel Order Fulfilment Platform for website, mobile app and 12 stores. Seven) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 695 Tm (engineers; eight weeks; four two-week sprints. Constraints: no historical velocity; payment sandbox) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 682 Tm (available Week 4; barcode scanners Week 5; warehouse and finance engagement limited to 90 minutes) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 669 Tm (weekly.) Tj ET
+BT /F2 12 Tf 1 0 0 1 44 645 Tm (Task 1\(a\) - Select methodology and design operating model \(2 marks\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 624 Tm (Selected methodology: Scrum integrated with Lean flow practices. Scrum enables four two-week inspection) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 611 Tm (and adaptation cycles for the fixed festival sale. The Product Owner manages a prioritized backlog; the) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 598 Tm (seven engineers build vertical increments despite zero baseline velocity. Lean WIP limits reduce DBA) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 585 Tm (waiting and frontend-backend-QA handoffs. Payment and scanner work use mocks before external) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 572 Tm (dependencies become available.) Tj ET
+BT /F2 10 Tf 1 0 0 1 49 554 Tm (Figure 1 - Original Agile-Lean operating model) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 537 Tm (Stakeholders -> Product Owner / Backlog -> Refinement -> Sprint Planning) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 524 Tm (-> In Development -> Code Review -> Integration Test -> Done) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 511 Tm (-> Sprint Review / Feedback -> Backlog reprioritization -> Next Sprint) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 498 Tm (Parallel control: Scrum Master monitors WIP, removes blockers, manages escalation; retrospective) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 485 Tm (improves the operating process.) Tj ET
+BT /F2 10 Tf 1 0 0 1 49 467 Tm (Roles and responsibilities) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 450 Tm (Product Owner) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 437 Tm (Orders backlog, clarifies business value and acceptance criteria, accepts increments and negotiates) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 424 Tm (scope under deadline constraints.) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 406 Tm (Scrum Master / Process Lead) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 393 Tm (Facilitates events, monitors the board, enforces WIP limits, tracks blockers and coordinates) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 380 Tm (escalations.) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 362 Tm (Seven engineers) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 349 Tm (Frontend, backend, database, QA and DevOps work together on vertical slices; collectively own quality,) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 336 Tm (documentation and release readiness.) Tj ET
+BT /F2 10 Tf 1 0 0 1 49 318 Tm (Sprint cadence and initial release sequencing) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 301 Tm (Sprint 1 \(Weeks 1-2\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 288 Tm (Catalogue, cart, checkout foundation, local order persistence, mock payment adapter, inventory basics.) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 270 Tm (Sprint 2 \(Weeks 3-4\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 257 Tm (Inventory sync, order tracking and payment integration; execute real sandbox tests only after) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 244 Tm (availability in Week 4.) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 226 Tm (Sprint 3 \(Weeks 5-6\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 213 Tm (Warehouse picking with actual barcode-scanner validation from Week 5, plus returns and refunds.) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 195 Tm (Sprint 4 \(Weeks 7-8\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 182 Tm (Support Console, Sales Analytics, regression, security, operational checks and release readiness.) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 164 Tm (Cadence: sprint planning 2 hours each sprint; daily Scrum 15 minutes; weekly refinement 45 minutes;) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 151 Tm (sprint review 45 minutes; retrospective 45 minutes. Start with small capacity-based commitments; derive) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 138 Tm (actual throughput after Sprint 1 rather than inventing velocity.) Tj ET
+BT /F2 10 Tf 1 0 0 1 49 120 Tm (Review protocol, escalation and stakeholder engagement) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 103 Tm (Review protocol) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 90 Tm (Demonstrate only Done increments in a test environment, check acceptance criteria, capture defects and) Tj ET
+0.75 0.8 0.88 RG 0.6 w 44 48 m 551 48 l S
+BT /F1 8 Tf 1 0 0 1 44 35 Tm (CSA10 - Session 2 | Nikitha R | Page 1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4778 >>
+stream
+BT /F2 9 Tf 1 0 0 1 44 804 Tm (SIMATS ENGINEERING | SAVEETHA INSTITUTE OF MEDICAL AND TECHNICAL SCIENCES) Tj ET
+BT /F2 9 Tf 1 0 0 1 44 783 Tm (CSA10 - SOFTWARE ENGINEERING | ASSIGNMENT 1 | SESSION 2) Tj ET
+0.75 0.8 0.88 RG 0.6 w 44 772 m 551 772 l S
+BT /F1 9 Tf 1 0 0 1 44 762 Tm (Nikitha R  |  Register No. 192524021  |  Btech AI&DS) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 753 Tm (decisions, and have the Product Owner confirm business acceptance. Retrospective chooses one) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 740 Tm (measurable improvement.) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 722 Tm (Escalation) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 709 Tm (Engineer flags blocked story immediately -> Scrum Master coordinates same day -> dependency owner and) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 696 Tm (PO after 1 working day -> sponsor after 2 days or immediately for launch-critical risk.) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 678 Tm (Engagement rules) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 665 Tm (Warehouse and finance jointly have at most 90 minutes per week. Non-review week: 45 minutes) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 652 Tm (clarification and 45 minutes decision buffer. Review week: 45 minutes review, 30 minutes clarification) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 639 Tm (and 15 minutes buffer. Send demos and questions early; log decisions asynchronously.) Tj ET
+BT /F2 12 Tf 1 0 0 1 44 615 Tm (Task 1\(b\) - Checkable Lean rules \(1 mark\)) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 594 Tm (WIP limits) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 581 Tm (In Development maximum 3; Code Review maximum 2; Integration Test maximum 2. Count blocked and) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 568 Tm (expedited items. When a column is full, stop pulling and help finish downstream work.) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 550 Tm (Reduce waiting) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 537 Tm (DBA reviews schema proposals during refinement; prefer versioned migrations and automated checks.) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 524 Tm (Review blocker age daily; use mocks before payment sandbox Week 4 and simulators before scanner) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 511 Tm (arrival Week 5; real integration tests are mandatory.) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 493 Tm (Reduce handoffs) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 480 Tm (Frontend, backend and QA refine together; agree API contracts, test cases and small vertical stories) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 467 Tm (before coding. Start review and testing requests within one working day.) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 449 Tm (Build quality in) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 436 Tm (CI on every change. Persist the order before charging; reuse the same idempotency key on retries;) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 423 Tm (reconcile uncertain payment outcomes before any retry.) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 405 Tm (Measure and improve) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 392 Tm (At every retrospective report completed items, WIP limit breaches, blocked time and cycle time.) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 379 Tm (Compare actual sprint data; do not assume historical velocity.) Tj ET
+BT /F2 12 Tf 1 0 0 1 44 355 Tm (Task 2\(a\) - Five-status WIP-limited workflow \(1 mark\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 334 Tm (To Do [No active WIP limit] -> In Development [WIP 3] -> Code Review [WIP 2] -> Integration Test [WIP 2]) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 321 Tm (-> Done [No active WIP limit]. Initial active capacity across working columns is 7 items for 7) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 308 Tm (engineers. To Do and Done are queues, not active WIP.) Tj ET
+BT /F2 10 Tf 1 0 0 1 49 290 Tm (Figure 2 - Illustrative board snapshot \(not a live Jira screenshot\)) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 273 Tm (To Do | no limit) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 260 Tm (OF-105: Order tracking \(1 queued\)) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 242 Tm (In Development | WIP 3) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 229 Tm (OF-102: Local order persistence; OF-103: Mock payment \(2 of 3\)) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 211 Tm (Code Review | WIP 2) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 198 Tm (OF-101: Catalogue API \(1 of 2\)) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 180 Tm (Integration Test | WIP 2) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 167 Tm (OF-104: Inventory checks \(1 of 2\)) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 149 Tm (Done | no limit) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 136 Tm (OF-100: CI setup \(1 finished\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 118 Tm (Transition conditions: To Do to In Development only if DoR met and WIP capacity exists. In Development) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 105 Tm (to Code Review after implementation and unit tests. Code Review to Integration Test after independent) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 92 Tm (approval and CI pass. Integration Test to Done after integration, security, privacy and DoD checks.) Tj ET
+0.75 0.8 0.88 RG 0.6 w 44 48 m 551 48 l S
+BT /F1 8 Tf 1 0 0 1 44 35 Tm (CSA10 - Session 2 | Nikitha R | Page 2) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 2786 >>
+stream
+BT /F2 9 Tf 1 0 0 1 44 804 Tm (SIMATS ENGINEERING | SAVEETHA INSTITUTE OF MEDICAL AND TECHNICAL SCIENCES) Tj ET
+BT /F2 9 Tf 1 0 0 1 44 783 Tm (CSA10 - SOFTWARE ENGINEERING | ASSIGNMENT 1 | SESSION 2) Tj ET
+0.75 0.8 0.88 RG 0.6 w 44 772 m 551 772 l S
+BT /F1 9 Tf 1 0 0 1 44 762 Tm (Nikitha R  |  Register No. 192524021  |  Btech AI&DS) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 753 Tm (Failed review or testing returns to In Development; no bypass. If a return breaches limits, stop new) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 740 Tm (pulls and swarm.) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 722 Tm (Jira setup: In the existing starter project, map all five workflow statuses to board columns; configure) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 709 Tm (maximum column constraints of 3 / 2 / 2 for active columns; enable blocked flags; document transitions;) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 696 Tm (capture a genuine screenshot with limits visible. Jira board WIP limits may be warning indicators, so) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 683 Tm (the team must enforce the pull policy.) Tj ET
+BT /F2 12 Tf 1 0 0 1 44 659 Tm (Task 2\(b\) - Written board policies \(1 mark\)) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 638 Tm (Blocked story) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 625 Tm (Flag in its current column; capture blocker, owner, date and next action. It continues to count) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 612 Tm (against WIP. Scrum Master reviews daily, escalates as specified, and resumes only after resolution.) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 594 Tm (Urgent production bug) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 581 Tm (PO and Scrum Master validate severity; permit only one expedited bug at once. Pause and return a) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 568 Tm (lower-priority item to To Do when necessary to free WIP capacity, retaining progress notes. Never skip) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 555 Tm (review, tests or security gates; communicate release scope trade-offs.) Tj ET
+BT /F2 9 Tf 1 0 0 1 49 537 Tm (Incomplete sprint / spillover) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 524 Tm (Never call unfinished work Done or count partial story points. At sprint close return it to the) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 511 Tm (Product Backlog, record cause and remaining effort, re-estimate if useful and let the PO reprioritize.) Tj ET
+BT /F1 9 Tf 1 0 0 1 61 498 Tm (Review repeated spillover in retrospectives.) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 480 Tm (Evidence status: This document shows a proposed board configuration and examples, not actual records.) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 467 Tm (The starter Jira/Azure/GitHub Projects workspace was not accessible; the live board screenshot must) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 454 Tm (still be captured for submission.) Tj ET
+0.75 0.8 0.88 RG 0.6 w 44 48 m 551 48 l S
+BT /F1 8 Tf 1 0 0 1 44 35 Tm (CSA10 - Session 2 | Nikitha R | Page 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000016 00000 n 
+0000000065 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000000469 00000 n 
+0000005433 00000 n 
+0000005569 00000 n 
+0000010398 00000 n 
+0000010535 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+13373
+%%EOF

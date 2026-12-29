@@ -1,0 +1,130 @@
+%PDF-1.4
+%ASCII
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4779 >>
+stream
+BT /F2 9 Tf 1 0 0 1 44 804 Tm (SIMATS ENGINEERING | SAVEETHA INSTITUTE OF MEDICAL AND TECHNICAL SCIENCES) Tj ET
+BT /F2 9 Tf 1 0 0 1 44 783 Tm (CSA10 - SOFTWARE ENGINEERING | ASSIGNMENT 1 | SESSION 5) Tj ET
+0.75 0.8 0.88 RG 0.6 w 44 772 m 551 772 l S
+BT /F1 9 Tf 1 0 0 1 44 762 Tm (Nikitha R  |  Register No. 192524021  |  Btech AI&DS) Tj ET
+BT /F2 12 Tf 1 0 0 1 44 747 Tm (Definition of Ready and Definition of Done) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 726 Tm (Student Name: Nikitha R Register Number: 192524021 Branch: Btech AI&DS) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 708 Tm (Case Study: Omnichannel Order Fulfilment Platform for website, mobile app and 12 stores. Seven) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 695 Tm (engineers; eight weeks; four two-week sprints. Constraints: no historical velocity; payment sandbox) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 682 Tm (available Week 4; barcode scanners Week 5; warehouse and finance engagement limited to 90 minutes) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 669 Tm (weekly.) Tj ET
+BT /F2 12 Tf 1 0 0 1 44 645 Tm (Task 1\(a\) - Formal Definition of Ready \(DoR\) \(1 mark\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 624 Tm (Policy: A Product Backlog item is Ready only when every applicable checkpoint is met. The Product Owner) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 611 Tm (and engineers check these conditions in refinement before sprint selection. If any mandatory gate fails,) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 598 Tm (retain the item in refinement rather than pulling it into the sprint.) Tj ET
+BT /F2 10 Tf 1 0 0 1 49 580 Tm (DoR checklist - all applicable criteria mandatory) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 563 Tm ([ ] Story and value) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 550 Tm (Define the user story, objective, owner, priority, scope and value. Slice small enough to finish) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 537 Tm (within one sprint.) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 519 Tm ([ ] Estimate) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 506 Tm (Team agrees a relative story-point estimate and verifies fit with available capacity; no historical) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 493 Tm (velocity is assumed.) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 475 Tm ([ ] Acceptance criteria) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 462 Tm (Document testable Given/When/Then outcomes covering normal, failed, invalid and boundary inputs,) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 449 Tm (including retries where relevant.) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 431 Tm ([ ] Dependency check) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 418 Tm (Identify APIs, DBA approvals, owners, hardware and environments. Payment sandbox is unavailable until) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 405 Tm (Week 4 and scanner devices until Week 5; split mock development from real dependency-gated) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 392 Tm (integration.) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 374 Tm ([ ] Data validation) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 361 Tm (Specify required fields, types, lengths, formats, allowed values and server-side checks. Validate) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 348 Tm (addresses, quantities, stock, currency and totals; reject malformed or unsafe input.) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 330 Tm ([ ] Security and privacy) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 317 Tm (Identify card or personal information, authorized roles, synthetic test data, masking and logging) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 304 Tm (restrictions. Agree idempotency and safe error handling for payment stories.) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 286 Tm ([ ] Test readiness) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 273 Tm (QA agrees test cases, environment and test data; questions fit the combined warehouse/finance) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 260 Tm (90-minute weekly availability.) Tj ET
+BT /F2 10 Tf 1 0 0 1 49 242 Tm (Example: safe payment retry story) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 225 Tm (Given a saved order and a unique idempotency key, when a timed-out payment request is retried with the) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 212 Tm (same key, then no second charge occurs and the order remains traceable. Reject invalid totals before) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 199 Tm (payment. Mock work may be Ready before Week 4; live sandbox verification is a separate dependency-gated) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 186 Tm (story.) Tj ET
+BT /F2 12 Tf 1 0 0 1 44 162 Tm (Task 1\(b\) - Formal Definition of Done \(DoD\) \(1 mark\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 141 Tm (Policy: An increment is Done only after all applicable checks pass and evidence is linked to the issue.) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 128 Tm (Engineers collectively verify delivery; QA verifies testing, and the Product Owner checks acceptance.) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 115 Tm (Every increment must be safe to release because the platform handles payments and customer addresses.) Tj ET
+0.75 0.8 0.88 RG 0.6 w 44 48 m 551 48 l S
+BT /F1 8 Tf 1 0 0 1 44 35 Tm (CSA10 - Session 5 | Nikitha R | Page 1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3576 >>
+stream
+BT /F2 9 Tf 1 0 0 1 44 804 Tm (SIMATS ENGINEERING | SAVEETHA INSTITUTE OF MEDICAL AND TECHNICAL SCIENCES) Tj ET
+BT /F2 9 Tf 1 0 0 1 44 783 Tm (CSA10 - SOFTWARE ENGINEERING | ASSIGNMENT 1 | SESSION 5) Tj ET
+0.75 0.8 0.88 RG 0.6 w 44 772 m 551 772 l S
+BT /F1 9 Tf 1 0 0 1 44 762 Tm (Nikitha R  |  Register No. 192524021  |  Btech AI&DS) Tj ET
+BT /F2 10 Tf 1 0 0 1 49 753 Tm (DoD checklist - all applicable criteria mandatory) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 736 Tm ([ ] Implementation) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 723 Tm (Acceptance criteria met, code merged into the shared branch and CI build succeeds.) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 705 Tm ([ ] Peer code review) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 692 Tm (At least one independent reviewer approves the change; all comments are resolved.) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 674 Tm ([ ] Passing tests) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 661 Tm (Unit, integration, regression and relevant end-to-end tests pass. Invalid inputs, failure recovery and) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 648 Tm (retries tested. No unresolved release-blocking defects.) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 630 Tm ([ ] Payment integrity) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 617 Tm (Orders persisted before payment; verify idempotency, double-charge prevention and timeout) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 604 Tm (reconciliation. Real sandbox checks pass for payment integration; scanner-dependent work passes) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 591 Tm (physical device tests.) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 573 Tm ([ ] Security checks) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 560 Tm (Static analysis, dependency and secret scans performed; no open critical/high security issues. Enforce) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 547 Tm (server-side validation, authentication, authorization and encrypted transport.) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 529 Tm ([ ] Privacy / RBAC) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 516 Tm (Never log card numbers, CVV, addresses or other personal data. Mask sensitive values, use synthetic) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 503 Tm (test data, enforce least-privilege role-based access and verify unauthorized users are rejected.) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 485 Tm ([ ] Release readiness) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 472 Tm (Deploy to test environment; pass migrations, smoke tests and rollback checks; update documentation and) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 459 Tm (attach review / CI / test evidence.) Tj ET
+BT /F2 9 Tf 1 0 0 1 52 441 Tm ([ ] Business acceptance) Tj ET
+BT /F1 9 Tf 1 0 0 1 59 428 Tm (Product Owner verifies all acceptance criteria; only then move the item to Done.) Tj ET
+BT /F2 10 Tf 1 0 0 1 49 410 Tm (Project or board description - proposed text) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 393 Tm (Omnichannel Order Fulfilment Platform: Every story must satisfy the Definition of Ready checklist before) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 380 Tm (development and all Definition of Done checks before closure. Blocked work remains visible and counts) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 367 Tm (toward WIP. Payment-integrity, security and privacy checks cannot be waived.) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 349 Tm (Configure the existing Jira, Azure DevOps or GitHub Projects project/board description with the full) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 336 Tm (checklists, save the change and capture a screenshot showing the policies. Evidence status: checklists) Tj ET
+BT /F1 9 Tf 1 0 0 1 49 323 Tm (and description text are prepared, but no actual project update or live screenshot is claimed.) Tj ET
+0.75 0.8 0.88 RG 0.6 w 44 48 m 551 48 l S
+BT /F1 8 Tf 1 0 0 1 44 35 Tm (CSA10 - Session 5 | Nikitha R | Page 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000016 00000 n 
+0000000065 00000 n 
+0000000128 00000 n 
+0000000225 00000 n 
+0000000327 00000 n 
+0000000463 00000 n 
+0000005293 00000 n 
+0000005429 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+9056
+%%EOF
