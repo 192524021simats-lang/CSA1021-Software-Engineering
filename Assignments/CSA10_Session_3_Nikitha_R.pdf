@@ -1,0 +1,174 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 6327 >>
+stream
+0.10 0.24 0.40 rg 42 776 513 41 re f
+1 1 1 rg
+BT /B 11 Tf 1 0 0 1 53 795 Tm (SIMATS ENGINEERING - CSA10 SOFTWARE ENGINEERING) Tj ET
+BT /R 9 Tf 1 0 0 1 53 781 Tm (ASSIGNMENT 1   |   SESSION 3   |   CO1) Tj ET
+BT /R 9 Tf 0.10 0.16 0.24 rg 1 0 0 1 44 756 Tm (Student: Nikitha R     Reg. No.: 192524021     Branch: Btech AI&DS) Tj ET
+0.72 0.78 0.86 RG .7 w 42 746 m 555 746 l S
+BT /B 12.2 Tf 0.10 0.16 0.24 rg 1 0 0 1 45 720 Tm (Session 3: XP-Style Acceptance Criteria for Sprint 1 Stories) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 49 698 Tm (Case study: Omnichannel Order Fulfilment Platform serving website, mobile app and 12 physical) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 49 684.4 Tm (stores. Original release: 8 weeks / four 2-week sprints. Delivery team: 7 engineers. Dependencies:) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 49 670.8 Tm (payment sandbox in Week 4, warehouse barcode devices in Week 5, and warehouse/finance stakeholders) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 49 657.1999999999999 Tm (limited to 90 minutes per week combined.) Tj ET
+BT /B 12.2 Tf 0.10 0.16 0.24 rg 1 0 0 1 45 632.5999999999999 Tm (Task 1\(a\) - XP-style test-first acceptance criteria \(2 marks\)) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 49 610.5999999999999 Tm (Write each acceptance test before implementation. The five Sprint 1 stories and their estimates are) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 49 596.9999999999999 Tm (A: Order Persistence with Idempotent Retry \(5 points\), B: Cart and Checkout UI \(5 points\), C:) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 49 583.3999999999999 Tm (Inventory Reservation API \(8 points\), D: Order Tracking Page \(3 points\), and E: Support Order Lookup) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 49 569.7999999999998 Tm (\(3 points\), totaling 24 planned points. Each criterion below is observable and automatable. No) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 49 556.1999999999998 Tm (actual acceptance-test run is claimed.) Tj ET
+BT /B 12.2 Tf 0.10 0.16 0.24 rg 1 0 0 1 45 531.5999999999998 Tm (Story A: Order persistence and idempotent retry \(5 points\)) Tj ET
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 509.5999999999998 Tm (A1 - Successful persistence) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 495.5999999999998 Tm (GIVEN a valid basket, shipping address and unique client request key WHEN the checkout API) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 481.9999999999998 Tm (receives a place-order request THEN it validates totals, persists exactly one order with a stable) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 468.39999999999975 Tm (order ID, assigns status PENDING_PAYMENT, and returns that ID with a success response.) Tj ET
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 449.7999999999997 Tm (A2 - Safe retry after timeout \(failure\)) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 435.7999999999997 Tm (GIVEN an order was saved but the client did not receive the response due to a timeout WHEN the) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 422.1999999999997 Tm (client retries with the same request key and identical payload THEN the API returns the original) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 408.5999999999997 Tm (order ID; the database contains one order and at most one payment attempt for that key; no) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 394.99999999999966 Tm (additional charge is initiated.) Tj ET
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 376.39999999999964 Tm (A3 - Conflicting reuse of key \(failure\)) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 362.39999999999964 Tm (GIVEN request key K is already associated with order X WHEN a request with key K arrives with a) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 348.7999999999996 Tm (different basket or amount THEN the API returns HTTP 409, does not alter order X, and creates) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 335.1999999999996 Tm (neither a new order nor another charge.) Tj ET
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 316.59999999999957 Tm (A4 - Test-first verification) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 302.59999999999957 Tm (Automated integration test: submit two identical requests concurrently with the same key; assert) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 288.99999999999955 Tm (one order record and one payment-attempt record. Use a mock gateway in Sprint 1 because the) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 275.3999999999995 Tm (sandbox is unavailable until Week 4.) Tj ET
+BT /B 12.2 Tf 0.10 0.16 0.24 rg 1 0 0 1 45 250.7999999999995 Tm (Story B: Cart and checkout UI \(5 points\)) Tj ET
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 228.7999999999995 Tm (B1 - Edit and checkout) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 214.7999999999995 Tm (GIVEN a shopper has two available catalogue products in the cart WHEN the shopper changes) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 201.1999999999995 Tm (quantity, enters a valid address and clicks Place Order THEN the UI recalculates line totals, tax) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 187.5999999999995 Tm (and final total correctly, shows a processing state, sends the order once, and displays the) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 173.99999999999952 Tm (returned order ID.) Tj ET
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 155.39999999999952 Tm (B2 - Input validation \(failure\)) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 141.39999999999952 Tm (GIVEN the address has a blank postal code or the cart quantity is zero or negative WHEN the) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 127.79999999999953 Tm (shopper attempts checkout THEN the UI highlights the invalid field, offers an accessible) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 114.19999999999953 Tm (explanation, and does not submit an order request.) Tj ET
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 95.59999999999954 Tm (B3 - Network failure recovery \(failure\)) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 81.59999999999954 Tm (GIVEN the order request times out after it may have reached the server WHEN the shopper chooses) Tj ET
+0.72 0.78 0.86 RG .7 w 42 47 m 555 47 l S
+BT /R 8 Tf 0.10 0.16 0.24 rg 1 0 0 1 44 34 Tm (Session 3  |  Nikitha R  |  Page 1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 6007 >>
+stream
+0.10 0.24 0.40 rg 42 776 513 41 re f
+1 1 1 rg
+BT /B 11 Tf 1 0 0 1 53 795 Tm (SIMATS ENGINEERING - CSA10 SOFTWARE ENGINEERING) Tj ET
+BT /R 9 Tf 1 0 0 1 53 781 Tm (ASSIGNMENT 1   |   SESSION 3   |   CO1) Tj ET
+BT /R 9 Tf 0.10 0.16 0.24 rg 1 0 0 1 44 756 Tm (Student: Nikitha R     Reg. No.: 192524021     Branch: Btech AI&DS) Tj ET
+0.72 0.78 0.86 RG .7 w 42 746 m 555 746 l S
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 726 Tm (Retry THEN the UI resends the same idempotency key, prevents duplicate taps during processing and) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 712.4 Tm (shows the existing order if the server reports success.) Tj ET
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 693.8 Tm (B4 - Test-first verification) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 679.8 Tm (UI tests assert totals, field errors, disabled submit state, and preserved idempotency key across) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 666.1999999999999 Tm (retries on website and mobile layouts. Checkout must not request or log card details in Sprint 1.) Tj ET
+BT /B 12.2 Tf 0.10 0.16 0.24 rg 1 0 0 1 45 641.5999999999999 Tm (Story C: Inventory reservation API \(8 points\)) Tj ET
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 619.5999999999999 Tm (C1 - Reserve available stock) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 605.5999999999999 Tm (GIVEN SKU-101 has available quantity 5 in the selected store or warehouse WHEN order O requests) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 591.9999999999999 Tm (reservation of quantity 2 THEN the API creates a reservation linked to O, returns) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 578.3999999999999 Tm (RESERVATION_CONFIRMED, and leaves available-to-promise quantity 3.) Tj ET
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 559.7999999999998 Tm (C2 - Out-of-stock \(failure\)) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 545.7999999999998 Tm (GIVEN SKU-101 has available quantity 1 WHEN an order requests quantity 2 THEN the API returns HTTP) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 532.1999999999998 Tm (409 OUT_OF_STOCK with available quantity 1, creates no reservation, and does not make availability) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 518.5999999999998 Tm (negative.) Tj ET
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 499.9999999999998 Tm (C3 - Concurrent requests \(failure\)) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 485.9999999999998 Tm (GIVEN a SKU has one available unit WHEN two independent orders simultaneously request one unit) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 472.39999999999975 Tm (THEN only one reservation succeeds, the second returns conflict, and total reserved units do not) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 458.7999999999997 Tm (exceed stock.) Tj ET
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 440.1999999999997 Tm (C4 - Repeat request and expiry) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 426.1999999999997 Tm (GIVEN a reservation exists for order O and SKU-101 WHEN the same reservation request is retried) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 412.5999999999997 Tm (THEN the API returns the existing reservation without double-decrementing stock. WHEN an unpaid) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 398.99999999999966 Tm (reservation expires THEN stock is released once and the audit trail records the transition.) Tj ET
+BT /B 12.2 Tf 0.10 0.16 0.24 rg 1 0 0 1 45 374.39999999999964 Tm (Story D: Order-tracking status page \(3 points\)) Tj ET
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 352.39999999999964 Tm (D1 - Display current status) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 338.39999999999964 Tm (GIVEN an authenticated customer owns order O with status CONFIRMED WHEN the customer opens the) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 324.7999999999996 Tm (tracking page THEN the page shows order ID, status, most recent update time and permitted timeline) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 311.1999999999996 Tm (steps from the order-status API.) Tj ET
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 292.59999999999957 Tm (D2 - Unauthorized or unknown order \(failure\)) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 278.59999999999957 Tm (GIVEN the user does not own order O or the order ID is unknown WHEN the user opens its tracking) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 264.99999999999955 Tm (URL THEN the server returns a non-disclosing not-found/forbidden result and the page shows an) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 251.39999999999955 Tm (appropriate error without revealing the customer's address or order details.) Tj ET
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 232.79999999999956 Tm (D3 - Delayed status service \(failure\)) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 218.79999999999956 Tm (GIVEN the status API times out WHEN the page requests the timeline THEN the page shows a retry) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 205.19999999999956 Tm (option and does not invent a new status; after retry succeeds, it displays the authoritative) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 191.59999999999957 Tm (status.) Tj ET
+BT /B 12.2 Tf 0.10 0.16 0.24 rg 1 0 0 1 45 166.99999999999957 Tm (Story E: Support-console order lookup \(3 points\)) Tj ET
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 144.99999999999957 Tm (E1 - Authorized search) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 130.99999999999957 Tm (GIVEN an authenticated support agent has ORDER_READ permission WHEN they search for a valid order) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 117.39999999999958 Tm (ID THEN the console shows the matching order ID, status, channel and masked customer/contact) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 103.79999999999959 Tm (summary, with access recorded in an audit log.) Tj ET
+0.72 0.78 0.86 RG .7 w 42 47 m 555 47 l S
+BT /R 8 Tf 0.10 0.16 0.24 rg 1 0 0 1 44 34 Tm (Session 3  |  Nikitha R  |  Page 2) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 2457 >>
+stream
+0.10 0.24 0.40 rg 42 776 513 41 re f
+1 1 1 rg
+BT /B 11 Tf 1 0 0 1 53 795 Tm (SIMATS ENGINEERING - CSA10 SOFTWARE ENGINEERING) Tj ET
+BT /R 9 Tf 1 0 0 1 53 781 Tm (ASSIGNMENT 1   |   SESSION 3   |   CO1) Tj ET
+BT /R 9 Tf 0.10 0.16 0.24 rg 1 0 0 1 44 756 Tm (Student: Nikitha R     Reg. No.: 192524021     Branch: Btech AI&DS) Tj ET
+0.72 0.78 0.86 RG .7 w 42 746 m 555 746 l S
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 726 Tm (E2 - Unauthorized lookup \(failure\)) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 712 Tm (GIVEN a signed-in user does not have ORDER_READ permission WHEN they search by order ID or invoke) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 698.4 Tm (the API directly THEN access is denied and neither order details nor customer addresses are) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 684.8 Tm (returned.) Tj ET
+BT /B 9.3 Tf 0.10 0.16 0.24 rg 1 0 0 1 52 666.1999999999999 Tm (E3 - No matches or malformed query \(failure\)) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 652.1999999999999 Tm (GIVEN a support agent enters an invalid order ID format or a nonexistent ID WHEN they submit a) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 638.5999999999999 Tm (search THEN the console shows a validation error or No matching order, executes no broad unbounded) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 60 624.9999999999999 Tm (query, and reveals no other orders.) Tj ET
+BT /B 12.2 Tf 0.10 0.16 0.24 rg 1 0 0 1 45 600.3999999999999 Tm (XP execution and evidence note) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 49 578.3999999999999 Tm (Use red-green-refactor: \(1\) store the Given/When/Then tests in story acceptance criteria; \(2\) run) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 49 564.7999999999998 Tm (failing automated tests before coding; \(3\) implement the minimum code to pass; \(4\) refactor under) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 49 551.1999999999998 Tm (CI. Add story-specific test evidence, reviewer approval and links to the project issues. The source) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 49 537.5999999999998 Tm (assignment requires a screenshot from the starter workspace; this PDF provides ready-to-paste) Tj ET
+BT /R 9.15 Tf 0.10 0.16 0.24 rg 1 0 0 1 49 523.9999999999998 Tm (acceptance criteria, not a fabricated Jira screenshot.) Tj ET
+0.72 0.78 0.86 RG .7 w 42 47 m 555 47 l S
+BT /R 8 Tf 0.10 0.16 0.24 rg 1 0 0 1 44 34 Tm (Session 3  |  Nikitha R  |  Page 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000460 00000 n 
+0000006838 00000 n 
+0000006972 00000 n 
+0000013030 00000 n 
+0000013165 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+15674
+%%EOF
