@@ -1,0 +1,261 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 6949 >>
+stream
+.08 .22 .36 rg 40 780 515 40 re f
+BT /B 10.5 Tf 1 1 1 rg 1 0 0 1 52 801 Tm (SIMATS ENGINEERING - CSA10 SOFTWARE ENGINEERING) Tj ET
+BT /R 9 Tf 1 1 1 rg 1 0 0 1 52 786 Tm (ASSIGNMENT 1 - SESSION 6 - CO1) Tj ET
+BT /R 9 Tf .09 .16 .26 rg 1 0 0 1 44 759 Tm (Nikitha R  |  192524021  |  Btech AI&DS) Tj ET
+.68 .76 .85 RG .6 w 43 746 m 552 746 l S
+BT /B 12 Tf .09 .16 .26 rg 1 0 0 1 44 723 Tm (Prioritized Backlog and Capacity-Based Release Plan) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 702 Tm (All four tasks answered \(9 marks\). Project: Omnichannel Order Fulfilment Platform for the web, app and) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 688.6 Tm (twelve stores. Seven engineers, eight-week fixed festival release \(four 2-week sprints\). Payment) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 675.2 Tm (sandbox only in Week 4; physical scanners only Week 5; warehouse and finance together available <=90) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 661.8000000000001 Tm (minutes per week.) Tj ET
+BT /B 12 Tf .09 .16 .26 rg 1 0 0 1 44 639.4000000000001 Tm (Task 1 - Prioritized Product Backlog \(3 marks\)) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 618.4000000000001 Tm (Eight INVEST-style stories are grouped under the three required epics. Each has a unique proposed story) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 605.0000000000001 Tm (key, owner role, story-point estimate, MoSCoW class and explicit dependency. Values represent proposed) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 591.6000000000001 Tm (planning entries for the starter project, not evidence that the Jira board has been configured.) Tj ET
+BT /B 10.2 Tf .09 .16 .26 rg 1 0 0 1 48 569.2000000000002 Tm (Epic E1: Order & Payment Management) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 551.2000000000002 Tm (S1 - Persist an order safely | 5 SP | MUST | Backend engineer | Depends: none) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 537.2000000000002 Tm (As a shopper, I want my checkout order stored with a unique request key so retries never produce a) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 523.8000000000002 Tm (duplicate order. Acceptance: a valid request creates one order; a repeated key returns the same) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 510.4000000000002 Tm (order; a reused key with different payload is rejected. Sprint 1.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 493.0000000000002 Tm (S2 - Usable cart and checkout | 5 SP | MUST | Frontend engineer | Depends: S1 for live order submit; UI mock can start independently) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 479.0000000000002 Tm (As a shopper, I want to adjust quantities, see the full payable total, validate my address and submit) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 465.60000000000025 Tm (checkout so I can order confidently. Acceptance: invalid inputs do not submit; totals recalculate;) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 452.2000000000003 Tm (retries preserve the request key. Sprint 1.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 434.8000000000003 Tm (S4 - Track order status | 3 SP | SHOULD | Frontend engineer | Depends: S1 order ID and order-status contract) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 420.8000000000003 Tm (As a shopper, I want a status page for my own order so I know whether it is confirmed, picked or) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 407.4000000000003 Tm (dispatched. Acceptance: correct latest status is displayed; non-owner lookup is denied. Sprint 1.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 390.00000000000034 Tm (S6 - Safe payment gateway integration | 5 SP | MUST | Backend/payment engineer | Depends: S1, S2 and S3; Week 4 payment sandbox) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 376.00000000000034 Tm (As a shopper, I want secure payment confirmation without double charging so checkout can complete) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 362.60000000000036 Tm (reliably. Acceptance: a timed-out payment is reconciled and safely retried with the same idempotency) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 349.2000000000004 Tm (key; real sandbox success/failure tests pass. Sprint 2.) Tj ET
+BT /B 10.2 Tf .09 .16 .26 rg 1 0 0 1 48 326.8000000000004 Tm (Epic E2: Inventory & Warehouse Picking) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 308.8000000000004 Tm (S3 - Reserve inventory atomically | 8 SP | MUST | Backend + database engineer | Depends: catalogue stock contract) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 294.8000000000004 Tm (As an order service, I want to reserve in-stock items atomically so overselling is prevented.) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 281.40000000000043 Tm (Acceptance: concurrent reservations never exceed availability; out-of-stock requests are rejected;) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 268.00000000000045 Tm (repeated reservations do not double-decrement. Sprint 1.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 250.60000000000045 Tm (S7 - Pick with warehouse scans | 5 SP | MUST | Full-stack/QA engineer | Depends: S3; Week 5 physical scanner arrival) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 236.60000000000045 Tm (As a warehouse picker, I want barcode scanning to confirm a reserved item so the right order is) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 223.20000000000044 Tm (packed. Acceptance: wrong or duplicate SKU scan is rejected; manual simulator flows are testable) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 209.80000000000044 Tm (earlier; real devices pass acceptance tests in Sprint 3.) Tj ET
+BT /B 10.2 Tf .09 .16 .26 rg 1 0 0 1 48 187.40000000000043 Tm (Epic E3: Support & Refund Lifecycle) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 169.40000000000043 Tm (S5 - Support order lookup | 3 SP | SHOULD | Full-stack engineer | Depends: S1, RBAC contract) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 155.40000000000043 Tm (As an authorized support agent, I want to find an order by ID so I can answer customer questions.) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 142.00000000000043 Tm (Acceptance: matching details are shown in masked form, access is audited, and unauthorized queries) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 128.60000000000042 Tm (return no customer information. Sprint 1.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 111.20000000000041 Tm (S8 - Auditable refund initiation | 5 SP | MUST | Backend + QA engineer | Depends: S6 payment reference, S5 order lookup and finance rule sign-off) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 97.20000000000041 Tm (As a finance agent, I want to initiate a refund within approved limits so customers are reimbursed) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 83.80000000000041 Tm (securely. Acceptance: permission and limits checked, request audited, repeated action does not) Tj ET
+.68 .76 .85 RG .6 w 43 45 m 552 45 l S
+BT /R 8 Tf .09 .16 .26 rg 1 0 0 1 44 30 Tm (CSA10 - Session 6 | Nikitha R | Page 1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 6291 >>
+stream
+.08 .22 .36 rg 40 780 515 40 re f
+BT /B 10.5 Tf 1 1 1 rg 1 0 0 1 52 801 Tm (SIMATS ENGINEERING - CSA10 SOFTWARE ENGINEERING) Tj ET
+BT /R 9 Tf 1 1 1 rg 1 0 0 1 52 786 Tm (ASSIGNMENT 1 - SESSION 6 - CO1) Tj ET
+BT /R 9 Tf .09 .16 .26 rg 1 0 0 1 44 759 Tm (Nikitha R  |  192524021  |  Btech AI&DS) Tj ET
+.68 .76 .85 RG .6 w 43 746 m 552 746 l S
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 728 Tm (trigger a second refund, and status updates once. Sprint 4.) Tj ET
+BT /B 10.2 Tf .09 .16 .26 rg 1 0 0 1 48 705.6 Tm (Backlog totals and INVEST quality check) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 687.6 Tm (E1 = 18 SP \(S1 5 + S2 5 + S4 3 + S6 5\). E2 = 13 SP \(S3 8 + S7 5\). E3 = 8 SP \(S5 3 + S8 5\). Grand total) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 674.2 Tm (= 39 SP across exactly 8 stories. Stories are individually valuable, negotiable on UI details, sized) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 660.8000000000001 Tm (for a sprint, estimated relatively and testable by explicit acceptance conditions. External API/device) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 647.4000000000001 Tm (gates are named rather than hidden in estimates. Initial ordering is S1, S3, S2, S4, S5, S6, S7, S8;) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 634.0000000000001 Tm (prioritization is revisited each sprint.) Tj ET
+BT /B 12 Tf .09 .16 .26 rg 1 0 0 1 44 611.6000000000001 Tm (Task 2 - Two stakeholder prioritization decisions \(1 mark\)) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 590.6000000000001 Tm (Decision 1 - Customer/Marketing vs Finance/Security) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 576.6000000000001 Tm (Options: \(A\) fast one-click checkout without persistence controls, or \(B\) slightly slower checkout) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 563.2000000000002 Tm (with server-side validation, persisted order and idempotency key. Choice: B. Reason: avoid) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 549.8000000000002 Tm (festival-sale duplicate charges, protect customer trust and preserve financial auditability.) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 536.4000000000002 Tm (Must-have S1 precedes live S2/S6.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 519.0000000000002 Tm (Decision 2 - Warehouse operations vs Finance) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 505.0000000000002 Tm (Options: \(A\) expand scanner-based picking before devices arrive, or \(B\) implement reservation and) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 491.60000000000025 Tm (simulator/manual picking first, then real device scans in Week 5 while safeguarding refund limits.) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 478.2000000000003 Tm (Choice: B. Reason: the hardware gate prevents truthful early device acceptance; finance approvals) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 464.8000000000003 Tm (remain mandatory for S8. Prioritize S3 in Sprint 1, S7 in Sprint 3 and S8 in Sprint 4.) Tj ET
+BT /B 12 Tf .09 .16 .26 rg 1 0 0 1 44 442.4000000000003 Tm (Task 3\(a\) - Capacity calculation with assumptions \(1 mark\)) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 421.4000000000003 Tm (Team size and sprint length) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 407.4000000000003 Tm (7 engineers x 10 working days \(two weeks\) = 70 person-days gross per sprint. Assume an 8-hour working) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 394.00000000000034 Tm (day and no public holiday.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 376.60000000000036 Tm (Ceremonies per engineer) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 362.60000000000036 Tm (Sprint planning 2h + review 1h + retrospective 1h + 10 daily Scrums x 15m = 2.5h + refinement 1.5h =) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 349.2000000000004 Tm (8h = 1 person-day per engineer; 7 x 1 = 7 person-days.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 331.8000000000004 Tm (Leave/absence assumption) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 317.8000000000004 Tm (Reserve 3 person-days per sprint for planned leave and unforeseen absence \(scenario assumption, not) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 304.40000000000043 Tm (observed attendance\).) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 287.00000000000045 Tm (Net attendance capacity) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 273.00000000000045 Tm (70 - 7 ceremony person-days - 3 leave person-days = 60 person-days.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 255.60000000000048 Tm (Focus factor) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 241.60000000000048 Tm (Use 65% for implementation, reviews and testing after support, coordination, unplanned work and) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 228.20000000000047 Tm (interruptions. Net delivery focus capacity = 60 x 0.65 = 39 focus person-days/sprint.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 210.80000000000047 Tm (Provisional point conversion) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 196.80000000000047 Tm (No historical velocity exists. For tentative release planning ONLY, assume 1.5 focused person-days) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 183.40000000000046 Tm (per story point, giving 39 / 1.5 = 26 SP notional ceiling/sprint; this is not a measured velocity.) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 170.00000000000045 Tm (Plan below stays at or below 24 SP and recalibrate after Sprint 1.) Tj ET
+BT /B 10.2 Tf .09 .16 .26 rg 1 0 0 1 48 147.60000000000045 Tm (Risk adjustment and release feasibility) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 129.60000000000045 Tm (Across four sprints: gross 280 person-days, ceremonies 28 person-days, assumed leave 12 person-days,) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 116.20000000000044 Tm (net 240 person-days and focused time 156 person-days. The eight stories total 39 SP, so raw point) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 102.80000000000044 Tm (capacity is not the release bottleneck; real payment, device, stakeholder and acceptance-test) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 89.40000000000043 Tm (dependencies are the dominant schedule gates. Do not use spare capacity to add untested features.) Tj ET
+.68 .76 .85 RG .6 w 43 45 m 552 45 l S
+BT /R 8 Tf .09 .16 .26 rg 1 0 0 1 44 30 Tm (CSA10 - Session 6 | Nikitha R | Page 2) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 6240 >>
+stream
+.08 .22 .36 rg 40 780 515 40 re f
+BT /B 10.5 Tf 1 1 1 rg 1 0 0 1 52 801 Tm (SIMATS ENGINEERING - CSA10 SOFTWARE ENGINEERING) Tj ET
+BT /R 9 Tf 1 1 1 rg 1 0 0 1 52 786 Tm (ASSIGNMENT 1 - SESSION 6 - CO1) Tj ET
+BT /R 9 Tf .09 .16 .26 rg 1 0 0 1 44 759 Tm (Nikitha R  |  192524021  |  Btech AI&DS) Tj ET
+.68 .76 .85 RG .6 w 43 746 m 552 746 l S
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 728 Tm (Re-estimate and re-plan from actual completed work after each sprint; never claim the illustrative 26) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 714.6 Tm (SP ceiling is real team velocity.) Tj ET
+BT /B 12 Tf .09 .16 .26 rg 1 0 0 1 44 692.2 Tm (Task 3\(b\) - Four-sprint value-focused release roadmap \(2 marks\)) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 671.2 Tm (Sprint 1 | Weeks 1-2 | 24 SP) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 657.2 Tm (S1 order persistence \(5\), S2 checkout \(5\), S3 inventory reservation \(8\), S4 tracking \(3\), S5 support) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 643.8000000000001 Tm (lookup \(3\). Goal: deliver a demonstrable customer order flow with safe local persistence, accurate) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 630.4000000000001 Tm (reservation and visibility, using a mocked payment response. Within assumed 26-SP ceiling; high) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 617.0000000000001 Tm (uncertainty -> split work further if team confidence is low.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 599.6000000000001 Tm (Sprint 2 | Weeks 3-4 | 5 SP) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 585.6000000000001 Tm (S6 payment gateway integration \(5\). Goal: enable secure payment confirmation, reconciliation and) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 572.2000000000002 Tm (idempotent retry; develop gateway contract tests in Week 3 and conduct REAL sandbox tests after Week) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 558.8000000000002 Tm (4 availability. Reserve remaining capacity for failures, integration, DBA and data migration review.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 541.4000000000002 Tm (Sprint 3 | Weeks 5-6 | 5 SP) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 527.4000000000002 Tm (S7 warehouse barcode picking \(5\). Goal: let warehouse staff verify reservations and accurately pick) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 514.0000000000002 Tm (customer orders. Before Week 5 use scan simulators/manual entry; from Week 5 validate on real scanner) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 500.60000000000025 Tm (devices. Remaining time for order-to-pick integration and stabilization.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 483.2000000000003 Tm (Sprint 4 | Weeks 7-8 | 5 SP) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 469.2000000000003 Tm (S8 auditable refund initiation \(5\). Goal: make controlled refunds traceable and launch-ready.) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 455.8000000000003 Tm (Complete finance reviews, permissions, regression testing, security/privacy validation, release) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 442.4000000000003 Tm (rehearsals and rollback checks by festival date.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 425.00000000000034 Tm (Roadmap capacity check) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 411.00000000000034 Tm (Sprint planned SP = 24 + 5 + 5 + 5 = 39 SP. Every sprint is <= provisional planning ceiling 26 SP.) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 397.60000000000036 Tm (The large late-sprint buffers are intentional because integration gates and release validation create) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 384.2000000000004 Tm (work not represented by these eight stories.) Tj ET
+BT /B 12 Tf .09 .16 .26 rg 1 0 0 1 44 361.8000000000004 Tm (Task 4\(a\) - Integration constraint timeline \(1 mark\)) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 340.8000000000004 Tm (Week 1 - Sprint 1) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 326.8000000000004 Tm (Set up data model, order persistence, stock mock, cart UI and automated tests. Gateway remains) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 313.40000000000043 Tm (mocked. No scanner hardware dependency yet.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 296.00000000000045 Tm (Week 2 - Sprint 1) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 282.00000000000045 Tm (Finalize S1-S5 acceptance, reservation concurrency tests and working order flow. Collect initial) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 268.6000000000005 Tm (velocity, blocked time and defect data for replanning.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 251.20000000000047 Tm (Week 3 - Sprint 2) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 237.20000000000047 Tm (Build S6 gateway adapter and tests against fake/sandbox-compatible responses. Keep local order and) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 223.80000000000047 Tm (payment attempt records; test idempotent retries using mock failures.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 206.40000000000046 Tm (Week 4 - Sprint 2 [PAYMENT GATE]) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 192.40000000000046 Tm (Payment sandbox becomes available. Execute live sandbox success, decline, timeout, duplicate retry) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 179.00000000000045 Tm (and reconciliation tests. S6 cannot be Done based only on earlier mocks.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 161.60000000000045 Tm (Week 5 - Sprint 3 [SCANNER GATE]) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 147.60000000000045 Tm (Physical barcode-scanner devices arrive. Run real scan success/wrong-SKU/duplicate/connection-loss) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 134.20000000000044 Tm (tests; earlier simulator tests cannot replace real device evidence.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 116.80000000000044 Tm (Week 6 - Sprint 3) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 102.80000000000044 Tm (Complete S7 picking acceptance, status updates and inventory reconciliation. Freeze major external) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 89.40000000000043 Tm (API shape changes.) Tj ET
+.68 .76 .85 RG .6 w 43 45 m 552 45 l S
+BT /R 8 Tf .09 .16 .26 rg 1 0 0 1 44 30 Tm (CSA10 - Session 6 | Nikitha R | Page 3) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 5295 >>
+stream
+.08 .22 .36 rg 40 780 515 40 re f
+BT /B 10.5 Tf 1 1 1 rg 1 0 0 1 52 801 Tm (SIMATS ENGINEERING - CSA10 SOFTWARE ENGINEERING) Tj ET
+BT /R 9 Tf 1 1 1 rg 1 0 0 1 52 786 Tm (ASSIGNMENT 1 - SESSION 6 - CO1) Tj ET
+BT /R 9 Tf .09 .16 .26 rg 1 0 0 1 44 759 Tm (Nikitha R  |  192524021  |  Btech AI&DS) Tj ET
+.68 .76 .85 RG .6 w 43 746 m 552 746 l S
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 728 Tm (Week 7 - Sprint 4) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 714 Tm (Implement and test S8 finance authorization, refund limits, audit trail and idempotency; run) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 700.6 Tm (end-to-end checkout-pick-refund regression.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 683.2 Tm (Week 8 - Sprint 4) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 669.2 Tm (Complete stakeholder review, privacy/security tests, deployment smoke tests, backup/rollback) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 655.8000000000001 Tm (rehearsal and final baseline release gate.) Tj ET
+BT /B 12 Tf .09 .16 .26 rg 1 0 0 1 44 633.4000000000001 Tm (Task 4\(b\) - Dependency sequence chart \(1 mark\)) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 612.4000000000001 Tm (Legend: --> means the predecessor must provide a usable accepted contract or implementation before) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 599.0000000000001 Tm (dependent integration starts. External gates are hard dates. Parallel mock/UI work may begin earlier,) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 585.6000000000001 Tm (but the final story cannot meet DoD before its required dependency is accepted.) Tj ET
+BT /B 10.2 Tf .09 .16 .26 rg 1 0 0 1 48 563.2000000000002 Tm (Figure 1. Story dependency sequence) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 545.2000000000002 Tm ([S1 Order Persistence] --> [S2 Live Checkout] ----+) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 531.8000000000002 Tm (| | |) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 518.4000000000002 Tm (+--> [S4 Tracking] +--> [S6 Payment] <---+ [S3 Reservation]) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 505.0000000000002 Tm (| ^) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 491.60000000000025 Tm (+--> [S5 Support Lookup] |) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 478.2000000000003 Tm ([WEEK 4 SANDBOX GATE]) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 456.8000000000003 Tm ([S3 Inventory Reservation] --> [S7 Warehouse Picking]) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 443.4000000000003 Tm (^) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 430.00000000000034 Tm ([WEEK 5 SCANNER GATE]) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 408.60000000000036 Tm ([S6 Payment] ------------+) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 395.2000000000004 Tm (+--> [S8 Auditable Refund]) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 381.8000000000004 Tm ([S5 Support Lookup] -----+ ^) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 368.40000000000043 Tm ([Finance sign-off]) Tj ET
+BT /B 10.2 Tf .09 .16 .26 rg 1 0 0 1 48 346.00000000000045 Tm (Dependency gate checklist) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 328.00000000000045 Tm (Before S2 live submission) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 314.00000000000045 Tm (S1 persists orders and returns stable order IDs; frontend can build independently with mock API.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 296.6000000000005 Tm (Before S6 acceptance) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 282.6000000000005 Tm (S1, S2 and S3 contracts verified; Week 4 sandbox tests pass; no double charges or untracked payment) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 269.2000000000005 Tm (state.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 251.8000000000005 Tm (Before S7 acceptance) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 237.8000000000005 Tm (S3 reservation semantics pass concurrency tests; Week 5 physical scanner tests pass.) Tj ET
+BT /B 9 Tf .09 .16 .26 rg 1 0 0 1 52 220.4000000000005 Tm (Before S8 acceptance) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 58 206.4000000000005 Tm (S6 payment reference and S5 secure lookup exist, and finance agrees refund limits and RBAC rules.) Tj ET
+BT /B 12 Tf .09 .16 .26 rg 1 0 0 1 44 184.00000000000048 Tm (Tool evidence and submission note) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 163.00000000000048 Tm (This PDF supplies the completed analysis and a proposed board-ready backlog. The assignment) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 149.60000000000048 Tm (specifically requires the three epics and eight stories entered in the starter Jira/Azure DevOps/GitHub) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 136.20000000000047 Tm (Projects workspace, including Story Points, priority, dependency links and responsible role; export or) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 122.80000000000047 Tm (screenshot these after entering them. The GitHub repository holding this PDF is not proof that the) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 109.40000000000046 Tm (starter project board has been updated. Do not substitute an illustrative chart for live project) Tj ET
+BT /R 9.05 Tf .09 .16 .26 rg 1 0 0 1 48 96.00000000000045 Tm (evidence.) Tj ET
+.68 .76 .85 RG .6 w 43 45 m 552 45 l S
+BT /R 8 Tf .09 .16 .26 rg 1 0 0 1 44 30 Tm (CSA10 - Session 6 | Nikitha R | Page 4) Tj ET
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000000467 00000 n 
+0000007467 00000 n 
+0000007601 00000 n 
+0000013943 00000 n 
+0000014078 00000 n 
+0000020370 00000 n 
+0000020506 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+25853
+%%EOF
