@@ -1,0 +1,295 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5114 >>
+stream
+.10 .25 .42 rg 42 775 511 44 re f
+BT /F2 11 Tf 1 1 1 rg 1 0 0 1 54 799 Tm (SIMATS ENGINEERING - SOFTWARE ENGINEERING) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 785 Tm (ASSIGNMENT 1 | PART 7 OF 10 | CO1) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 47 758 Tm (Nikitha R  |  Register No. 192524021  |  B.Tech AI&DS) Tj ET
+.72 .78 .85 RG .8 w 42 746 m 551 746 l S
+BT /F2 12 Tf .11 .16 .24 rg 1 0 0 1 45 722 Tm (Sprint 1 Simulation and Process Improvement) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 699 Tm (Case: Omnichannel Order Fulfilment Platform - web, mobile app and 12 stores; seven engineers;) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 685.5 Tm (eight-week launch. Payment sandbox in Week 4, barcode test devices Week 5, and finance/warehouse) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 672 Tm (stakeholders limited to 90 minutes weekly.) Tj ET
+BT /F2 12 Tf .11 .16 .24 rg 1 0 0 1 45 647.5 Tm (Task 5\(a\) - Pre-simulation prediction \(1 mark\)) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 624.5 Tm (Prediction recorded BEFORE interpreting the given log: the bottleneck will be flow delay at DBA) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 611 Tm (schema approval and constrained senior code review. Inventory story C is 8 of 24 committed points) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 597.5 Tm (\(33.3%\); if C stalls, substantial effort and testing will be delayed. Payment timeout/retry may) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 584 Tm (produce a critical correctness defect, and late warehouse terminology feedback may cause rework on D.) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 570.5 Tm (The team should protect safety, not classify untested changes as Done.) Tj ET
+BT /F2 10 Tf .11 .16 .24 rg 1 0 0 1 50 547 Tm (Measurable flow-health indicators) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 530 Tm (Burndown / throughput) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 517 Tm (Daily remaining story points \(only when the full story reaches Done\); end-sprint completed points) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 503.5 Tm (and completion rate.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 485 Tm (Cycle time) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 472 Tm (Working days from first In Development to Done, counting start and completion dates inclusively.) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 458.5 Tm (For an unstarted story report N/A, not zero.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 440 Tm (Blocked time) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 427 Tm (Count full workdays a story cannot progress for external approval or reviewer capacity; also) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 413.5 Tm (distinguish defect-rework time. All blocked work continues to count as WIP.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 395 Tm (Daily WIP) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 382 Tm (Number of stories started but not Done, including blocked and Code Review / Integration Test.) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 368.5 Tm (Compare with in-development 3, code review 2, integration test 2 WIP policy and note any breach.) Tj ET
+BT /F2 12 Tf .11 .16 .24 rg 1 0 0 1 45 344 Tm (Task 5\(b\) - Ten-event replay and state-change log \(2 marks\)) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 321 Tm (This is a REPLAY of the supplied, prescribed scenario, not an actual update of a connected) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 307.5 Tm (Jira/Azure/GitHub Projects board. Where the source does not state an intermediate state, it is not) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 294 Tm (invented; a Done outcome is accepted as an event-level state transition. Suggested issue labels are) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 280.5 Tm (A-E.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 262 Tm (E1 | Day 1) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 249 Tm (A \(5\), B \(5\), C \(8\): To Do -> In Development. D and E remain To Do. In-progress WIP = 3.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 230.5 Tm (E2 | Day 2) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 217.5 Tm (C: blocked in In Development by inventory DBA schema approval; flag blocker and owner, waiting) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 204 Tm (starts. WIP remains 3.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 185.5 Tm (E3 | Day 3) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 172.5 Tm (B: In Development -> Code Review. D \(3\): To Do -> In Development. C remains blocked. WIP 4, so the) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 159 Tm (overall started-work count exceeds three, though active development-column count may be within) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 145.5 Tm (three.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 127 Tm (E4 | Day 4) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 114 Tm (C: DBA approval received, unblock in In Development \(2 full blocked days: Days 2-3\). B: Code Review) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 100.5 Tm (-> Integration Test. WIP 4.) Tj ET
+.72 .78 .85 RG .8 w 42 49 m 551 49 l S
+BT /F1 8 Tf .11 .16 .24 rg 1 0 0 1 46 33 Tm (CSA10 / Part 7  |  Nikitha R  |  Page 1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 6170 >>
+stream
+.10 .25 .42 rg 42 775 511 44 re f
+BT /F2 11 Tf 1 1 1 rg 1 0 0 1 54 799 Tm (SIMATS ENGINEERING - SOFTWARE ENGINEERING) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 785 Tm (ASSIGNMENT 1 | PART 7 OF 10 | CO1) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 47 758 Tm (Nikitha R  |  Register No. 192524021  |  B.Tech AI&DS) Tj ET
+.72 .78 .85 RG .8 w 42 746 m 551 746 l S
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 728 Tm (E5 | Day 5) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 715 Tm (Mock payment API timeout exposes duplicate orders; defect raised. A returns/remains In Development) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 701.5 Tm (for idempotency-key correction. No successful completion credited. WIP 4.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 683 Tm (E6 | Day 6) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 670 Tm (B: Integration Test -> Done, +5 points. D: In Development -> Code Review. WIP 3, remaining 19) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 656.5 Tm (points.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 638 Tm (E7 | Day 7) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 625 Tm (Warehouse review rejects D's generic status labels. D: Code Review -> In Development for warehouse) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 611.5 Tm (terms. WIP 3; feedback causes rework.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 593 Tm (E8 | Day 8) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 580 Tm (A: -> Done after retry/idempotency fix, +5 points. C is in Code Review, waiting one full day for) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 566.5 Tm (the sole senior reviewer. WIP 2; remaining 14 points.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 548 Tm (E9 | Day 9) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 535 Tm (D: -> Done, +3 points. C: Code Review -> Integration Test. WIP 1, remaining 11 points.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 516.5 Tm (E10 | Day 10) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 503.5 Tm (C: Integration Test -> Done, +8 points. E \(support lookup, 3 points\) never started and spills over.) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 490 Tm (WIP 0; remaining 3 points.) Tj ET
+BT /F2 10 Tf .11 .16 .24 rg 1 0 0 1 50 466.5 Tm (End-of-sprint board snapshot \(derived, not a screenshot\)) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 449.5 Tm (To Do: E \(3 SP\), flagged SPILLOVER.) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 436 Tm (In Development: empty. Code Review: empty. Integration Test: empty.) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 422.5 Tm (Done: A \(5\), B \(5\), C \(8\), D \(3\) = 21 SP.) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 409 Tm (Completion: 4/5 stories = 80%; 21/24 points = 87.5%. E is not Done; 3 points are carried to Product) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 395.5 Tm (Backlog for reprioritization. The simulated board record must be entered into the course starter) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 382 Tm (workspace for genuine tool screenshots.) Tj ET
+BT /F2 12 Tf .11 .16 .24 rg 1 0 0 1 45 357.5 Tm (Task 5\(c\) - Burndown, cycle time, blockers and WIP \(3 marks\)) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 334.5 Tm (Measurement convention: one snapshot at each day's end; points are burned only on Done. Ideal line is) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 321 Tm (linear, from 24 points at Day 0 to 0 at Day 10. No fractional story-point completion is assigned.) Tj ET
+BT /F2 10 Tf .11 .16 .24 rg 1 0 0 1 50 297.5 Tm (Chart 1 - Sprint burndown \(points remaining\)) Tj ET
+.9 .92 .95 RG .6 w 70 135.5 435 132 re S
+.86 .89 .93 RG .4 w 70 135.5 m 505 135.5 l S
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 44 133.5 Tm (0) Tj ET
+.86 .89 .93 RG .4 w 70 168.5 m 505 168.5 l S
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 44 166.5 Tm (6) Tj ET
+.86 .89 .93 RG .4 w 70 201.5 m 505 201.5 l S
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 44 199.5 Tm (12) Tj ET
+.86 .89 .93 RG .4 w 70 234.5 m 505 234.5 l S
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 44 232.5 Tm (18) Tj ET
+.86 .89 .93 RG .4 w 70 267.5 m 505 267.5 l S
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 44 265.5 Tm (24) Tj ET
+.18 .39 .67 RG 1.7 w
+m 70.0 267.5 l 113.5 254.3 l 157.0 241.1 l 200.5 227.9 l 244.0 214.7 l 287.5 201.5 l 331.0 188.3 l 374.5 175.1 l 418.0 161.9 l 461.5 148.7 l 505.0 135.5 S
+.18 .39 .67 rg 68 265.5 4 4 re f
+.18 .39 .67 rg 111.5 252.3 4 4 re f
+.18 .39 .67 rg 155 239.1 4 4 re f
+.18 .39 .67 rg 198.5 225.9 4 4 re f
+.18 .39 .67 rg 242 212.7 4 4 re f
+.18 .39 .67 rg 285.5 199.5 4 4 re f
+.18 .39 .67 rg 329 186.3 4 4 re f
+.18 .39 .67 rg 372.5 173.1 4 4 re f
+.18 .39 .67 rg 416 159.9 4 4 re f
+.18 .39 .67 rg 459.5 146.7 4 4 re f
+.18 .39 .67 rg 503 133.5 4 4 re f
+.84 .38 .22 RG 1.7 w
+m 70.0 267.5 l 113.5 267.5 l 157.0 267.5 l 200.5 267.5 l 244.0 267.5 l 287.5 267.5 l 331.0 240.0 l 374.5 240.0 l 418.0 212.5 l 461.5 196.0 l 505.0 152.0 S
+.84 .38 .22 rg 68 265.5 4 4 re f
+.84 .38 .22 rg 111.5 265.5 4 4 re f
+.84 .38 .22 rg 155 265.5 4 4 re f
+.84 .38 .22 rg 198.5 265.5 4 4 re f
+.84 .38 .22 rg 242 265.5 4 4 re f
+.84 .38 .22 rg 285.5 265.5 4 4 re f
+.84 .38 .22 rg 329 238 4 4 re f
+.84 .38 .22 rg 372.5 238 4 4 re f
+.84 .38 .22 rg 416 210.5 4 4 re f
+.84 .38 .22 rg 459.5 194 4 4 re f
+.84 .38 .22 rg 503 150 4 4 re f
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 66 122.5 Tm (0) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 109.5 122.5 Tm (1) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 153 122.5 Tm (2) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 196.5 122.5 Tm (3) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 240 122.5 Tm (4) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 283.5 122.5 Tm (5) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 327 122.5 Tm (6) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 370.5 122.5 Tm (7) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 414 122.5 Tm (8) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 457.5 122.5 Tm (9) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 501 122.5 Tm (10) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 104.5 Tm (Blue: Ideal \(24, 21.6, 19.2, 16.8, 14.4, 12, 9.6, 7.2, 4.8, 2.4, 0\)) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 91 Tm (Orange: Actual \(24, 24, 24, 24, 24, 24, 19, 19, 14, 11, 3\)) Tj ET
+.72 .78 .85 RG .8 w 42 49 m 551 49 l S
+BT /F1 8 Tf .11 .16 .24 rg 1 0 0 1 46 33 Tm (CSA10 / Part 7  |  Nikitha R  |  Page 2) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 5588 >>
+stream
+.10 .25 .42 rg 42 775 511 44 re f
+BT /F2 11 Tf 1 1 1 rg 1 0 0 1 54 799 Tm (SIMATS ENGINEERING - SOFTWARE ENGINEERING) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 785 Tm (ASSIGNMENT 1 | PART 7 OF 10 | CO1) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 47 758 Tm (Nikitha R  |  Register No. 192524021  |  B.Tech AI&DS) Tj ET
+.72 .78 .85 RG .8 w 42 746 m 551 746 l S
+BT /F2 10 Tf .11 .16 .24 rg 1 0 0 1 50 723 Tm (Chart 2 - Completed-story cycle time \(working days\)) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 706 Tm (Inclusive start-to-Done convention: A started Day 1, Done Day 8 = 8 days; B 1 -> 6 = 6 days; C 1 ->) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 692.5 Tm (10 = 10 days; D 3 -> 9 = 7 days. E never started = N/A. Average for completed stories = \(8+6+10+7\)/4) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 679 Tm (= 7.75 working days. C is longest, consistent with blocked DBA approval and the constrained reviewer.) Tj ET
+.9 .92 .95 RG .6 w 70 515.5 435 132 re S
+.86 .89 .93 RG .4 w 70 515.5 m 505 515.5 l S
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 44 513.5 Tm (0) Tj ET
+.86 .89 .93 RG .4 w 70 548.5 m 505 548.5 l S
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 44 546.5 Tm (3) Tj ET
+.86 .89 .93 RG .4 w 70 581.5 m 505 581.5 l S
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 44 579.5 Tm (5) Tj ET
+.86 .89 .93 RG .4 w 70 614.5 m 505 614.5 l S
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 44 612.5 Tm (8) Tj ET
+.86 .89 .93 RG .4 w 70 647.5 m 505 647.5 l S
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 44 645.5 Tm (10) Tj ET
+.18 .39 .67 RG 1.7 w
+m 70.0 621.1 l 215.0 594.7 l 360.0 647.5 l 505.0 607.9 S
+.18 .39 .67 rg 68 619.1 4 4 re f
+.18 .39 .67 rg 213 592.7 4 4 re f
+.18 .39 .67 rg 358 645.5 4 4 re f
+.18 .39 .67 rg 503 605.9 4 4 re f
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 66 502.5 Tm (A) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 211 502.5 Tm (B) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 356 502.5 Tm (C) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 501 502.5 Tm (D) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 484.5 Tm (Blue: Cycle-time days \(8, 6, 10, 7\)) Tj ET
+BT /F2 10 Tf .11 .16 .24 rg 1 0 0 1 50 461 Tm (Chart 3 - Daily work in progress) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 444 Tm (WIP counts all started, unfinished stories \(including blocked items\): Days 1-10 =) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 430.5 Tm ([3,3,4,4,4,3,3,2,1,0]. Peak 4 stories Days 3-5; average 2.7 stories; blocked C for Days 2-3 \(2) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 417 Tm (story-days\); reviewer wait C on Day 8 \(1 story-day\). Total explicit blocked/waiting = 3 story-days.) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 403.5 Tm (Rework on A and D is discussed separately because the source does not specify exact blocked) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 390 Tm (durations.) Tj ET
+.9 .92 .95 RG .6 w 70 226.5 435 132 re S
+.86 .89 .93 RG .4 w 70 226.5 m 505 226.5 l S
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 44 224.5 Tm (0) Tj ET
+.86 .89 .93 RG .4 w 70 259.5 m 505 259.5 l S
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 44 257.5 Tm (1) Tj ET
+.86 .89 .93 RG .4 w 70 292.5 m 505 292.5 l S
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 44 290.5 Tm (3) Tj ET
+.86 .89 .93 RG .4 w 70 325.5 m 505 325.5 l S
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 44 323.5 Tm (4) Tj ET
+.86 .89 .93 RG .4 w 70 358.5 m 505 358.5 l S
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 44 356.5 Tm (5) Tj ET
+.18 .39 .67 RG 1.7 w
+m 70.0 305.7 l 118.3 305.7 l 166.7 332.1 l 215.0 332.1 l 263.3 332.1 l 311.7 305.7 l 360.0 305.7 l 408.3 279.3 l 456.7 252.9 l 505.0 226.5 S
+.18 .39 .67 rg 68 303.7 4 4 re f
+.18 .39 .67 rg 116.33333333333333 303.7 4 4 re f
+.18 .39 .67 rg 164.66666666666666 330.1 4 4 re f
+.18 .39 .67 rg 213 330.1 4 4 re f
+.18 .39 .67 rg 261.3333333333333 330.1 4 4 re f
+.18 .39 .67 rg 309.6666666666667 303.7 4 4 re f
+.18 .39 .67 rg 358 303.7 4 4 re f
+.18 .39 .67 rg 406.3333333333333 277.3 4 4 re f
+.18 .39 .67 rg 454.66666666666663 250.9 4 4 re f
+.18 .39 .67 rg 503 224.5 4 4 re f
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 66 213.5 Tm (1) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 114.33333333333333 213.5 Tm (2) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 162.66666666666666 213.5 Tm (3) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 211 213.5 Tm (4) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 259.3333333333333 213.5 Tm (5) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 307.6666666666667 213.5 Tm (6) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 356 213.5 Tm (7) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 404.3333333333333 213.5 Tm (8) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 452.66666666666663 213.5 Tm (9) Tj ET
+BT /F1 7 Tf .11 .16 .24 rg 1 0 0 1 501 213.5 Tm (10) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 195.5 Tm (Blue: Daily WIP \(3, 3, 4, 4, 4, 3, 3, 2, 1, 0\)) Tj ET
+BT /F2 12 Tf .11 .16 .24 rg 1 0 0 1 45 171 Tm (Task 5\(d\) - Inefficiency and Sprint 2 improvement \(1 mark\)) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 148 Tm (Finding: handoff-induced waiting and late validation dominate: C spent 2 days waiting for DBA) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 134.5 Tm (approval and a further 1 day in review; A required retry-safety defect rework; D changed labels after) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 121 Tm (a late warehouse review. E never started despite 24 SP committed, leaving 3 SP undone.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 102.5 Tm (Concrete Sprint 2 rule) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 89.5 Tm (Before sprint planning, DBA reviews schema migrations/constraints and signs off the inventory) Tj ET
+.72 .78 .85 RG .8 w 42 49 m 551 49 l S
+BT /F1 8 Tf .11 .16 .24 rg 1 0 0 1 46 33 Tm (CSA10 / Part 7  |  Nikitha R  |  Page 3) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 1967 >>
+stream
+.10 .25 .42 rg 42 775 511 44 re f
+BT /F2 11 Tf 1 1 1 rg 1 0 0 1 54 799 Tm (SIMATS ENGINEERING - SOFTWARE ENGINEERING) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 785 Tm (ASSIGNMENT 1 | PART 7 OF 10 | CO1) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 47 758 Tm (Nikitha R  |  Register No. 192524021  |  B.Tech AI&DS) Tj ET
+.72 .78 .85 RG .8 w 42 746 m 551 746 l S
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 728 Tm (interface in refinement. Reserve a backup reviewer and impose a one-working-day review-service) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 714.5 Tm (target; pair backend and QA to write idempotency tests before gateway implementation. Send) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 701 Tm (warehouse status terminology and acceptance criteria asynchronously before Day 1.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 682.5 Tm (Measurement target) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 669.5 Tm (Reduce external/reviewer blocked time from 3 explicit story-days to at most 1 story-day per) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 656 Tm (comparable sprint, review turnaround <=1 working day, zero duplicate-order failures in CI, and no) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 642.5 Tm (premature Done. Collect true sprint statistics next time rather than assuming the target has) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 629 Tm (already been met.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 610.5 Tm (Evidence limitation) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 597.5 Tm (No genuine board screenshots can be supplied without access to the actual starter workspace.) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 584 Tm (Screenshots of real updates should be attached separately; all charts here are reconstructed from) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 570.5 Tm (the given ten-event scenario.) Tj ET
+.72 .78 .85 RG .8 w 42 49 m 551 49 l S
+BT /F1 8 Tf .11 .16 .24 rg 1 0 0 1 46 33 Tm (CSA10 / Part 7  |  Nikitha R  |  Page 4) Tj ET
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000000469 00000 n 
+0000005634 00000 n 
+0000005770 00000 n 
+0000011991 00000 n 
+0000012128 00000 n 
+0000017768 00000 n 
+0000017906 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+19925
+%%EOF

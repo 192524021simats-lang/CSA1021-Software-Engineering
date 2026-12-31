@@ -1,0 +1,187 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5779 >>
+stream
+.10 .25 .42 rg 42 775 511 44 re f
+BT /F2 11 Tf 1 1 1 rg 1 0 0 1 54 799 Tm (SIMATS ENGINEERING - SOFTWARE ENGINEERING) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 785 Tm (ASSIGNMENT 1 | PART 8 OF 10 | CO1) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 47 758 Tm (Nikitha R  |  Register No. 192524021  |  B.Tech AI&DS) Tj ET
+.72 .78 .85 RG .8 w 42 746 m 551 746 l S
+BT /F2 12 Tf .11 .16 .24 rg 1 0 0 1 45 722 Tm (Feasibility and Impact of Changed Conditions) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 699 Tm (Case: Omnichannel Order Fulfilment Platform - web, mobile app and 12 stores; seven engineers;) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 685.5 Tm (eight-week launch. Payment sandbox in Week 4, barcode test devices Week 5, and finance/warehouse) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 672 Tm (stakeholders limited to 90 minutes weekly.) Tj ET
+BT /F2 12 Tf .11 .16 .24 rg 1 0 0 1 45 647.5 Tm (Part 8 - Task 1\(c\): First-release feasibility \(1 mark\)) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 624.5 Tm (Feasibility is CONDITIONAL for an eight-week baseline release: the project can prioritize a safe) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 611 Tm (end-to-end path but cannot responsibly promise complete sophistication for all nine modules while) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 597.5 Tm (payment and scanner dependencies arrive late. Evaluate technical, operational and financial) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 584 Tm (dimensions together.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 565.5 Tm (Technical feasibility - conditional) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 552.5 Tm (Seven cross-functional engineers can build local order persistence, safe retries, cart, inventory) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 539 Tm (reservation and status/support flows before external integration. API contracts, mocks and) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 525.5 Tm (integration CI de-risk Week 4 gateway access and Week 5 scanners. Technical non-negotiables: DB) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 512 Tm (uniqueness on idempotency keys, serialized inventory reservation, payment reconciliation,) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 498.5 Tm (server-side validation, least-privilege RBAC, protected personal data and passing) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 485 Tm (regression/security tests.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 466.5 Tm (Operational feasibility - conditional) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 453.5 Tm (Warehouse and finance together provide at most 90 minutes/week. Use pre-circulated process maps and) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 440 Tm (test examples, a 45-minute review plus 30-minute clarification and 15-minute decision buffer. Trial) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 426.5 Tm (warehouse scans on simulators first, then confirm on physical scanners after Week 5. Train support) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 413 Tm (staff in masked order lookup, prepare incident handoffs and define rollback/reconciliation) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 399.5 Tm (runbooks.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 381 Tm (Financial feasibility - scenario estimate, not an actual budget) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 368 Tm (Illustrative cost model: 7 engineers x 8 weeks x 40 h/week x Rs 1,000/hour blended loaded cost = Rs) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 354.5 Tm (22,40,000. Add 15% tool/test/environment contingency = Rs 3,36,000; estimated delivery budget Rs) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 341 Tm (25,76,000 excluding gateway fees, equipment purchase and ongoing cloud operations. Validate rates,) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 327.5 Tm (hardware and transaction fees with finance before approval.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 309 Tm (Go/no-go decision) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 296 Tm (Proceed only with a reduced critical-path scope: checkout, order persistence, idempotent payment,) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 282.5 Tm (reservations, minimum picking, tracking, secure support lookup and controlled refunds. Defer) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 269 Tm (advanced analytics/personalization. No launch with duplicate-charge, oversell,) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 255.5 Tm (unauthorized-data-access or unresolved critical refund defects.) Tj ET
+BT /F2 12 Tf .11 .16 .24 rg 1 0 0 1 45 231 Tm (Part 8 - Task 6\(a\): Impact diagnosis \(2 marks\)) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 208 Tm (At the end of Sprint 1 management extends one warehouse to three regional warehouses with distinct) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 194.5 Tm (tax, shipping and refund rules; Team Beta \(seven engineers\) joins; Team Alpha loses its lead payments) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 181 Tm (engineer for the remainder of the release; the festival-sale deadline remains fixed. Impact) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 167.5 Tm (calculations use the replay of the source-provided Part 7 simulation, not real project metrics.) Tj ET
+BT /F2 10 Tf .11 .16 .24 rg 1 0 0 1 50 144 Tm (Measured-from-scenario Sprint 1 baseline) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 127 Tm (Throughput / delivery) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 114 Tm (Committed A5+B5+C8+D3+E3 = 24 points. Done A5, B5, C8, D3 = 21 points, or 87.5%; E3 spills. Four of) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 100.5 Tm (five stories finish; completed-story average cycle time = 7.75 days \(A8, B6, C10, D7\).) Tj ET
+.72 .78 .85 RG .8 w 42 49 m 551 49 l S
+BT /F1 8 Tf .11 .16 .24 rg 1 0 0 1 46 33 Tm (CSA10 / Part 8  |  Nikitha R  |  Page 1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 5662 >>
+stream
+.10 .25 .42 rg 42 775 511 44 re f
+BT /F2 11 Tf 1 1 1 rg 1 0 0 1 54 799 Tm (SIMATS ENGINEERING - SOFTWARE ENGINEERING) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 785 Tm (ASSIGNMENT 1 | PART 8 OF 10 | CO1) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 47 758 Tm (Nikitha R  |  Register No. 192524021  |  B.Tech AI&DS) Tj ET
+.72 .78 .85 RG .8 w 42 746 m 551 746 l S
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 728 Tm (Flow losses) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 715 Tm (C is blocked on DBA approval for Days 2-3: 2 story-days, and waits on reviewer in Day 8: 1) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 701.5 Tm (additional story-day. Peak concurrent WIP is 4 stories; mean WIP is 2.7. A needed idempotency fix) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 688 Tm (and D needed warehouse terminology rework; their exact effort cost is not quantified in the given) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 674.5 Tm (log.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 656 Tm (Limits of extrapolation) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 643 Tm (One simulated sprint is not historical team velocity. A 21-point baseline may guide a cautious) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 629.5 Tm (starting forecast, but its uncertainty is high and cannot be transferred directly to a new) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 616 Tm (seven-person team without calibration.) Tj ET
+BT /F2 10 Tf .11 .16 .24 rg 1 0 0 1 50 592.5 Tm (Staffing capacity change \(transparent assumptions\)) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 575.5 Tm (Headcount) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 562.5 Tm (Alpha: 7 to 6 engineers = 1/7 = 14.3% loss, specifically in payment expertise. Add Beta: total 6+7) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 549 Tm (= 13 engineers, or 85.7% more people than the original seven; productivity does not rise) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 535.5 Tm (proportionally.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 517 Tm (Gross sprint capacity) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 504 Tm (Assume 10 workdays per sprint. Original 7x10 = 70 person-days; revised 13x10 = 130 person-days.) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 490.5 Tm (Assume ceremonies 1 day/engineer, leave 3 days for the original team and 6 combined for the) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 477 Tm (enlarged delivery group, focus factor 65%.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 458.5 Tm (Usable development capacity) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 445.5 Tm (Original: \(70-7-3\) x 0.65 = 39 focused person-days/sprint. Revised before cross-team overhead:) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 432 Tm (\(130-13-6\) x 0.65 = 72.15 focused person-days. Deduct an assumed 15% coordination/contract-testing) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 418.5 Tm (overhead: 72.15 x 0.85 = 61.33 days, about 1.57x the original usable capacity. These are planning) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 405 Tm (assumptions, not measured staffing or velocity.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 386.5 Tm (Payments specialist loss) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 373.5 Tm (The missing lead is a critical skill constraint. A headcount-based estimate understates risk:) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 360 Tm (gateway knowledge transfer, payment idempotency, timeout handling and finance sign-off can remain) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 346.5 Tm (on the release critical path despite added Beta capacity.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 328 Tm (Regional scope estimate \(explicit assumption\)) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 315 Tm (Add region-specific configuration/rule verification for two additional warehouses. Illustrative) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 301.5 Tm (incremental effort: tax rules 6 SP, shipping/routing rules 5 SP, refunds/audit rules 5 SP = +16 SP) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 288 Tm (to refine; this is NOT an approved backlog or measured estimate. Cross-region inventory and rule) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 274.5 Tm (contract tests become mandatory.) Tj ET
+BT /F2 12 Tf .11 .16 .24 rg 1 0 0 1 45 250 Tm (Risk-prioritized release impact) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 227 Tm (Critical: payment correctness / single expert) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 214 Tm (Pair an Alpha engineer with a Beta backend engineer immediately, document gateway adapter) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 200.5 Tm (decisions, preserve one idempotency key across retries, validate live payment sandbox in Week 4 and) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 187 Tm (audit finance reconciliation. Escalate unresolved payment issues on the same day.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 168.5 Tm (High: region-specific compliance and refunds) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 155.5 Tm (One Product Owner maintains one prioritized backlog. Obtain three-region rule examples and finance) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 142 Tm (sign-off in the 90-minute weekly stakeholder window; version region rules and run cross-region) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 128.5 Tm (tax/shipping/refund regression.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 110 Tm (High: inventory and picking) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 97 Tm (Atomic regional inventory reservation prevents oversell. Barcode devices arrive only Week 5, so) Tj ET
+.72 .78 .85 RG .8 w 42 49 m 551 49 l S
+BT /F1 8 Tf .11 .16 .24 rg 1 0 0 1 46 33 Tm (CSA10 / Part 8  |  Nikitha R  |  Page 2) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 4145 >>
+stream
+.10 .25 .42 rg 42 775 511 44 re f
+BT /F2 11 Tf 1 1 1 rg 1 0 0 1 54 799 Tm (SIMATS ENGINEERING - SOFTWARE ENGINEERING) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 785 Tm (ASSIGNMENT 1 | PART 8 OF 10 | CO1) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 47 758 Tm (Nikitha R  |  Register No. 192524021  |  B.Tech AI&DS) Tj ET
+.72 .78 .85 RG .8 w 42 746 m 551 746 l S
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 728 Tm (simulator tests can start earlier but real scanner acceptance must be finished in Sprint 3.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 709.5 Tm (High: inter-team API dependencies) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 696.5 Tm (Divide feature ownership: Alpha handles orders, checkout, payment and tracking; Beta handles) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 683 Tm (inventory, regional shipping/tax policies, picking and returns. Joint API contract tests, one) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 669.5 Tm (shared integrated increment and synchronized two-week sprints reduce integration and handoff risk.) Tj ET
+BT /F2 9.1 Tf .11 .16 .24 rg 1 0 0 1 50 651 Tm (Medium: schedule and onboarding) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 638 Tm (Protect safety-critical scope; defer advanced Sales Analytics, personalization, bulk support) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 624.5 Tm (reporting and UI polish. Reserve Sprint 4 for integration, security, rollback and launch rehearsal) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 62 611 Tm (instead of filling all available apparent capacity.) Tj ET
+BT /F2 12 Tf .11 .16 .24 rg 1 0 0 1 45 586.5 Tm (Numerical comparison and conclusion) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 563.5 Tm (Illustrative original remaining work from the earlier proposed eight-story backlog: S5 \(3 SP\) + S6) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 550 Tm (\(5\) + S7 \(5\) + S8 \(5\) = 18 SP, but source-log completion says E/S5 \(3\) is the only Sprint 1) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 536.5 Tm (spillover; do not assume S6-S8 were included in Sprint 1 commitment. Added 16 SP region-rule estimate) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 523 Tm (gives an illustrative minimum 34 SP of already identified work, excluding test, training, hardening) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 509.5 Tm (and defects. Dividing simulated 21-point Sprint 1 output by 39 focused person-days is NOT a reliable) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 496 Tm (productivity coefficient because points are relative; hence no guaranteed 34-point delivery promise) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 482.5 Tm (should be inferred.) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 464 Tm (Recommendation: conditionally feasible with two teams and a fixed-date minimum safe release, but the) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 450.5 Tm (constraint is integration and knowledge, not just personnel. Re-estimate the entire remaining backlog) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 437 Tm (jointly after Team Beta onboarding, assign API ownership, demonstrate Week 4 payment and Week 5) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 423.5 Tm (scanner gates, and freeze nonessential features when risk exceeds the remaining contingency. Report) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 410 Tm (issues as risks instead of claiming completed integrations.) Tj ET
+BT /F2 12 Tf .11 .16 .24 rg 1 0 0 1 45 385.5 Tm (Evidence notes) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 362.5 Tm (Part 7 chart figures are calculated directly from the ten events specified in the uploaded Part 7) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 349 Tm (assignment. The finance rate, headcount capacity factor, coordination reserve and region-scope story) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 335.5 Tm (points are transparent illustrative assumptions; replace with actual organizational data as) Tj ET
+BT /F1 9 Tf .11 .16 .24 rg 1 0 0 1 50 322 Tm (available. Genuine Jira/Azure/GitHub Projects board screenshots were not provided.) Tj ET
+.72 .78 .85 RG .8 w 42 49 m 551 49 l S
+BT /F1 8 Tf .11 .16 .24 rg 1 0 0 1 46 33 Tm (CSA10 / Part 8  |  Nikitha R  |  Page 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000462 00000 n 
+0000006292 00000 n 
+0000006428 00000 n 
+0000012141 00000 n 
+0000012278 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+16475
+%%EOF
