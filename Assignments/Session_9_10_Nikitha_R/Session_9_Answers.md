@@ -1,5 +1,5 @@
 # CSA10 Software Engineering — Session 9 (Part 9): Roadmap, Priorities and Release Scope
-**Student:** Logeshwari V | **Register no.:** 192524439 | **Department:** B.Tech AI&DS
+**Student:** Nikitha R | **Register no.:** 192524021 | **Department:** B.Tech AI&DS
 **Assessment:** 5 marks — Task 3(d) 1, Task 4(b) 2, Task 6(b) 2.
 
 ## Case study and planning basis

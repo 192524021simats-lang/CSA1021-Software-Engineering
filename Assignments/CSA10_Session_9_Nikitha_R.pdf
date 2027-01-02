@@ -15,14 +15,14 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 6440 >>
+<< /Length 6433 >>
 stream
 .09 .24 .41 rg 40 783 515 40 re f
 BT /B 11 Tf 1 1 1 rg 1 0 0 1 51 802 Tm (SIMATS ENGINEERING | CSA10 SOFTWARE ENGINEERING) Tj ET
-BT /R 9 Tf 1 1 1 rg 1 0 0 1 51 787 Tm (SESSION 9 - LOGESHWARI V - 192524439) Tj ET
+BT /R 9 Tf 1 1 1 rg 1 0 0 1 51 787 Tm (SESSION 9 - NIKITHA R - 192524021) Tj ET
 BT /B 14 Tf .10 .16 .25 rg 1 0 0 1 49 755 Tm (CSA10 Software Engineering - Session 9 \(Part 9\): Roadmap, Priorities) Tj ET
 BT /B 14 Tf .10 .16 .25 rg 1 0 0 1 49 736 Tm (and Release Scope) Tj ET
-BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 703 Tm (Student: Logeshwari V | Register no.: 192524439 | Department: B.Tech AI&DS) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 703 Tm (Student: Nikitha R | Register no.: 192524021 | Department: B.Tech AI&DS) Tj ET
 BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 685.8 Tm (Assessment: 5 marks - Task 3\(d\) 1, Task 4\(b\) 2, Task 6\(b\) 2.) Tj ET
 BT /B 11 Tf .10 .16 .25 rg 1 0 0 1 49 661.5999999999999 Tm (Case study and planning basis) Tj ET
 BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 637.5999999999999 Tm (Omnichannel Order Fulfilment Platform for website, mobile app and 12 stores. Eight weeks in four two-week) Tj ET
@@ -68,11 +68,11 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 5839 >>
+<< /Length 5835 >>
 stream
 .09 .24 .41 rg 40 783 515 40 re f
 BT /B 11 Tf 1 1 1 rg 1 0 0 1 51 802 Tm (SIMATS ENGINEERING | CSA10 SOFTWARE ENGINEERING) Tj ET
-BT /R 9 Tf 1 1 1 rg 1 0 0 1 51 787 Tm (SESSION 9 - LOGESHWARI V - 192524439) Tj ET
+BT /R 9 Tf 1 1 1 rg 1 0 0 1 51 787 Tm (SESSION 9 - NIKITHA R - 192524021) Tj ET
 BT /B 10 Tf .10 .16 .25 rg 1 0 0 1 49 755 Tm (Dependency sequence \(proposed\)) Tj ET
 BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 733.8 Tm (flowchart LR) Tj ET
 BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 716.5999999999999 Tm (A["A: Persist order + idempotent retry"] --> B["B: Checkout UI live submit"]) Tj ET
@@ -122,11 +122,11 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 10 0 R >>
 endobj
 10 0 obj
-<< /Length 726 >>
+<< /Length 722 >>
 stream
 .09 .24 .41 rg 40 783 515 40 re f
 BT /B 11 Tf 1 1 1 rg 1 0 0 1 51 802 Tm (SIMATS ENGINEERING | CSA10 SOFTWARE ENGINEERING) Tj ET
-BT /R 9 Tf 1 1 1 rg 1 0 0 1 51 787 Tm (SESSION 9 - LOGESHWARI V - 192524439) Tj ET
+BT /R 9 Tf 1 1 1 rg 1 0 0 1 51 787 Tm (SESSION 9 - NIKITHA R - 192524021) Tj ET
 BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 755 Tm (Measurability and limitations. These are forward-looking targets, not observed passes. Use weekly) Tj ET
 BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 741.8 Tm (burndown/burn-up, sprint throughput, integration-test results, failed payment retries and unresolved) Tj ET
 BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 728.5999999999999 Tm (critical defects to decide whether to reduce scope.) Tj ET
@@ -142,12 +142,12 @@ xref
 0000000197 00000 n 
 0000000272 00000 n 
 0000000406 00000 n 
-0000006897 00000 n 
-0000007031 00000 n 
-0000012921 00000 n 
-0000013056 00000 n 
+0000006891 00000 n 
+0000007025 00000 n 
+0000012912 00000 n 
+0000013047 00000 n 
 trailer
 << /Size 11 /Root 1 0 R >>
 startxref
-13833
+13821
 %%EOF

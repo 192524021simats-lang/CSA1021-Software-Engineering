@@ -1,5 +1,5 @@
 # CSA10 Software Engineering — Session 10 (Part 10): Decisions, Risks and Ethics
-**Student:** Logeshwari V | **Register no.:** 192524439 | **Department:** B.Tech AI&DS
+**Student:** Nikitha R | **Register no.:** 192524021 | **Department:** B.Tech AI&DS
 **Assessment:** 5 marks — Task 7(a) 2, Task 7(b) 2, Task 7(c) 1.
 
 ## Evidence context

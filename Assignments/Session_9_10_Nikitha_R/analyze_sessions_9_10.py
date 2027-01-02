@@ -45,7 +45,7 @@ def analyze():
     wip = [sum(v["started"] is not None and v["started"] <= day and v["done"] > day
                for v in COMPLETED.values()) for day in range(1, 11)]
     return {
-        "student": {"name": "Logeshwari V", "register_no": "192524439", "department": "B.Tech AI&DS"},
+        "student": {"name": "Nikitha R", "register_no": "192524021", "department": "B.Tech AI&DS"},
         "source": "Prescribed ten-event educational scenario, not real Jira execution",
         "committed_points": committed, "done_points": done_points,
         "spillover_points": committed - done_points,
