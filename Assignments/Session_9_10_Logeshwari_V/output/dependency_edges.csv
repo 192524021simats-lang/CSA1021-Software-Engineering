@@ -1,0 +1,12 @@
+predecessor,successor
+A,B
+A,D
+A,E
+A,F
+B,F
+C,B
+C,F
+C,G
+F,H
+E,H
+G,D

@@ -1,0 +1,153 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 6440 >>
+stream
+.09 .24 .41 rg 40 783 515 40 re f
+BT /B 11 Tf 1 1 1 rg 1 0 0 1 51 802 Tm (SIMATS ENGINEERING | CSA10 SOFTWARE ENGINEERING) Tj ET
+BT /R 9 Tf 1 1 1 rg 1 0 0 1 51 787 Tm (SESSION 9 - LOGESHWARI V - 192524439) Tj ET
+BT /B 14 Tf .10 .16 .25 rg 1 0 0 1 49 755 Tm (CSA10 Software Engineering - Session 9 \(Part 9\): Roadmap, Priorities) Tj ET
+BT /B 14 Tf .10 .16 .25 rg 1 0 0 1 49 736 Tm (and Release Scope) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 703 Tm (Student: Logeshwari V | Register no.: 192524439 | Department: B.Tech AI&DS) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 685.8 Tm (Assessment: 5 marks - Task 3\(d\) 1, Task 4\(b\) 2, Task 6\(b\) 2.) Tj ET
+BT /B 11 Tf .10 .16 .25 rg 1 0 0 1 49 661.5999999999999 Tm (Case study and planning basis) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 637.5999999999999 Tm (Omnichannel Order Fulfilment Platform for website, mobile app and 12 stores. Eight weeks in four two-week) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 624.3999999999999 Tm (sprints; the payment sandbox is available only in Week 4, barcode scanners only in Week 5, and finance) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 611.1999999999998 Tm (plus warehouse representatives have 90 minutes per week combined. At the end of Sprint 1, a second) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 597.9999999999998 Tm (seven-engineer team joins, the Alpha payments lead becomes unavailable, and the platform must serve three) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 584.7999999999997 Tm (regional warehouses with regional tax, shipping and refund policies without moving the festival-sale) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 571.5999999999997 Tm (deadline. This is a proposed design, not a claim that a Jira board was changed.) Tj ET
+BT /B 11 Tf .10 .16 .25 rg 1 0 0 1 49 547.3999999999996 Tm (Task 3\(d\) - Two competing-priority decisions \(1 mark\)) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 523.3999999999996 Tm (Competing stakeholders Options Chosen priority Justification and consequence ) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 506.19999999999965 Tm (- - - - ) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 488.99999999999966 Tm (Marketing/customer experience wants fast checkout; finance/security needs payment audit and no duplicate) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 475.79999999999967 Tm (charges. A: launch one-click payment before reconciliation; B: persist order, validate totals, use) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 462.5999999999997 Tm (idempotency keys and audit payment outcomes before speed enhancements. B - Payment correctness is) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 449.3999999999997 Tm (Must-have; checkout speed polish is Could-have. A timeout must not create duplicate charges. The core) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 436.1999999999997 Tm (order is saved before calling payment; retry uses the same key. Alpha owns the gate, with sandbox) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 422.9999999999997 Tm (validation in Week 4. ) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 405.7999999999997 Tm (Warehouse wants early scanning automation; finance wants audited refunds and customers want reliable) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 392.59999999999974 Tm (status. A: claim scanning completed before hardware arrives; B: use simulated/manual workflows first,) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 379.39999999999975 Tm (then real scans from Week 5; parallelize finance-approved refund rules. B - Reservation accuracy and) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 366.19999999999976 Tm (compliant refunds first, hardware acceptance only after Week 5. A would provide false readiness. Beta) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 352.9999999999998 Tm (owns physical scanning and region-aware policies; a joint review uses the 90-minute stakeholder time. ) Tj ET
+BT /B 11 Tf .10 .16 .25 rg 1 0 0 1 49 328.7999999999998 Tm (Task 4\(b\) - Integration schedule and dependency chart \(2 marks\)) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 304.7999999999998 Tm (Week / sprint Milestone / permitted work Explicit acceptance gate ) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 287.5999999999998 Tm (- - - ) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 270.3999999999998 Tm (W1-2 / Sprint 1 A order persistence + idempotency, B cart/checkout UI, C inventory reservation, D) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 257.1999999999998 Tm (tracking status; E support lookup may spill. Use mock payment and scan simulator. Internal contract,) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 243.99999999999983 Tm (tests, order persistence and reservation; no production payment claim. ) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 226.79999999999984 Tm (W3 / Sprint 2 Alpha documents payment adapter and mock timeout/reconciliation tests; Beta begins regional) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 213.59999999999985 Tm (inventory and rules interfaces. Contract tests and pairing replace missing payment expert. ) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 196.39999999999986 Tm (W4 / Sprint 2 Payment sandbox becomes available; execute approved/refused/timeout/retry cases and verify) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 183.19999999999987 Tm (zero double charges. GATE P: gateway integration not Done until real sandbox tests pass. ) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 165.9999999999999 Tm (W5 / Sprint 3 Barcode test scanners arrive; Beta runs physical scan, wrong-SKU, duplicate-scan and) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 152.7999999999999 Tm (disconnect tests. GATE S: scanner-dependent story not Done before real device validation. ) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 135.5999999999999 Tm (W6 / Sprint 3 End-to-end regional picking, order-status events, shipping quote and refund rules; review) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 122.3999999999999 Tm (three regions. Tests for every region and no inventory oversell. ) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 105.1999999999999 Tm (W7-8 / Sprint 4 Regression, privacy/RBAC, refund safety, failover/rollback, release rehearsal; defer) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 91.9999999999999 Tm (noncritical features. No unresolved critical security, payment or stock integrity defects at launch. ) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 43 34 Tm (Session 9 | B.Tech AI&DS | Page 1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 5839 >>
+stream
+.09 .24 .41 rg 40 783 515 40 re f
+BT /B 11 Tf 1 1 1 rg 1 0 0 1 51 802 Tm (SIMATS ENGINEERING | CSA10 SOFTWARE ENGINEERING) Tj ET
+BT /R 9 Tf 1 1 1 rg 1 0 0 1 51 787 Tm (SESSION 9 - LOGESHWARI V - 192524439) Tj ET
+BT /B 10 Tf .10 .16 .25 rg 1 0 0 1 49 755 Tm (Dependency sequence \(proposed\)) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 733.8 Tm (flowchart LR) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 716.5999999999999 Tm (A["A: Persist order + idempotent retry"] --> B["B: Checkout UI live submit"]) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 699.3999999999999 Tm (A --> D["D: Order tracking"]) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 682.1999999999998 Tm (A --> E["E: Support order lookup"]) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 664.9999999999998 Tm (C["C: Atomic inventory reservation"] --> B) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 647.7999999999997 Tm (B --> P["F: Payment gateway"]) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 630.5999999999997 Tm (A --> P) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 613.3999999999996 Tm (C --> P) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 596.1999999999996 Tm (PG["WEEK 4: sandbox gate"] --> P) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 578.9999999999995 Tm (C --> W["G: Warehouse scan/pick"]) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 561.7999999999995 Tm (SG["WEEK 5: scanners gate"] --> W) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 544.5999999999995 Tm (P --> R["H: Audited refund"]) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 527.3999999999994 Tm (E --> R) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 510.19999999999936 Tm (W --> D) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 492.9999999999994 Tm (RR["Beta: region tax/shipping/refund rules"] --> B) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 53 475.7999999999994 Tm (RR --> R) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 454.5999999999994 Tm (A-E are the five Sprint 1 story labels. F/G/H and regional rules are illustrative follow-on work, not) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 441.3999999999994 Tm (original Sprint 1 commitments. Prototypes can begin earlier, but each gate blocks final acceptance.) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 428.1999999999994 Tm (Cross-team interfaces: Alpha publishes OrderCreated/PaymentStatus; Beta publishes ReservationConfirmed,) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 414.99999999999943 Tm (RegionalQuote and PickingStatus. Each event uses a stable order ID, schema version and duplicate-safe) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 401.79999999999944 Tm (processing.) Tj ET
+BT /B 11 Tf .10 .16 .25 rg 1 0 0 1 49 377.59999999999945 Tm (Task 6\(b\) - Revised measurable objectives and scope boundaries \(2 marks\)) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 353.59999999999945 Tm (Team Alpha \(6 available engineers after the payment lead's absence\). Own catalogue, checkout, order) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 340.39999999999947 Tm (persistence, payment integration, customer tracking and shared order API. Objectives: \(i\) zero duplicate) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 327.1999999999995 Tm (orders or charges across repeated/concurrent timeout tests; \(ii\) 100% pass of critical gateway sandbox) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 313.9999999999995 Tm (cases by end of Sprint 2 \(Week 4 gate\); \(iii\) versioned order/checkout contracts verified with Beta) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 300.7999999999995 Tm (before Sprint 3; \(iv\) 100% critical RBAC and personal-data masking tests before release. Does not own) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 287.5999999999995 Tm (warehouse scanners or regional policy implementation. Pair a backend developer with Beta to recover) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 274.3999999999995 Tm (payment knowledge.) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 250.19999999999953 Tm (Team Beta \(7 engineers newly joining\). Own atomic region-aware inventory, three-warehouse routing,) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 236.99999999999955 Tm (picking/scanner workflow, tax/shipping/refund rule service, secure support/refund workflow. Objectives:) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 223.79999999999956 Tm (\(i\) no oversell in concurrent reservation tests; \(ii\) 3/3 regional tax, shipping and refund rule) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 210.59999999999957 Tm (acceptance suites pass before release; \(iii\) actual scanner tests pass in Sprint 3 after Week 5; \(iv\)) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 197.39999999999958 Tm (refund idempotency, permissions and audit trail verified for every region. Does not own card charging,) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 184.1999999999996 Tm (checkout UI or order source-of-truth.) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 159.9999999999996 Tm (Shared integration commitments. One prioritized Product Backlog, a Product Owner, aligned two-week) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 146.7999999999996 Tm (sprints, joint planning of dependencies, contract tests on every interface change and a shared integrated) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 133.59999999999962 Tm (increment per sprint. Delivery deadline fixed, quality gates not waived. Weekly stakeholder allocation:) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 120.39999999999962 Tm (30 min clarifications, 45 min demo/review, 15 min decisions \(finance + warehouse combined\). Defer) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 107.19999999999962 Tm (advanced Sales Analytics, personalized recommendations, optional support dashboards and cosmetic) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 93.99999999999962 Tm (enhancements to protect the safe fulfilment journey.) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 43 34 Tm (Session 9 | B.Tech AI&DS | Page 2) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 726 >>
+stream
+.09 .24 .41 rg 40 783 515 40 re f
+BT /B 11 Tf 1 1 1 rg 1 0 0 1 51 802 Tm (SIMATS ENGINEERING | CSA10 SOFTWARE ENGINEERING) Tj ET
+BT /R 9 Tf 1 1 1 rg 1 0 0 1 51 787 Tm (SESSION 9 - LOGESHWARI V - 192524439) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 755 Tm (Measurability and limitations. These are forward-looking targets, not observed passes. Use weekly) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 741.8 Tm (burndown/burn-up, sprint throughput, integration-test results, failed payment retries and unresolved) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 728.5999999999999 Tm (critical defects to decide whether to reduce scope.) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 43 34 Tm (Session 9 | B.Tech AI&DS | Page 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000406 00000 n 
+0000006897 00000 n 
+0000007031 00000 n 
+0000012921 00000 n 
+0000013056 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+13833
+%%EOF

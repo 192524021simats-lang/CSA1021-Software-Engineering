@@ -1,0 +1,121 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 6605 >>
+stream
+.09 .24 .41 rg 40 783 515 40 re f
+BT /B 11 Tf 1 1 1 rg 1 0 0 1 51 802 Tm (SIMATS ENGINEERING | CSA10 SOFTWARE ENGINEERING) Tj ET
+BT /R 9 Tf 1 1 1 rg 1 0 0 1 51 787 Tm (SESSION 10 - LOGESHWARI V - 192524439) Tj ET
+BT /B 14 Tf .10 .16 .25 rg 1 0 0 1 49 755 Tm (CSA10 Software Engineering - Session 10 \(Part 10\): Decisions, Risks) Tj ET
+BT /B 14 Tf .10 .16 .25 rg 1 0 0 1 49 736 Tm (and Ethics) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 703 Tm (Student: Logeshwari V | Register no.: 192524439 | Department: B.Tech AI&DS) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 685.8 Tm (Assessment: 5 marks - Task 7\(a\) 2, Task 7\(b\) 2, Task 7\(c\) 1.) Tj ET
+BT /B 11 Tf .10 .16 .25 rg 1 0 0 1 49 661.5999999999999 Tm (Evidence context) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 637.5999999999999 Tm (Use the assigned Part 7 Sprint 1 scenario \(10 working days; 24 committed points\). Story A order) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 624.3999999999999 Tm (persistence 5, B checkout UI 5, C inventory API 8, D tracking 3 and E support lookup 3. According to the) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 611.1999999999998 Tm (scenario, B finishes Day 6, A Day 8, D Day 9 and C Day 10; E never starts. Thus 21/24 = 87.5% points) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 597.9999999999998 Tm (finish, 3 points spill over. Inclusive start-to-Done times: A 8d, B 6d, C 10d, D 7d; average 7.75 days. C) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 584.7999999999997 Tm (waits on DBA approval Days 2-3 \(2 days\) and a sole reviewer Day 8 \(1 day\). These are scenario-derived) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 571.5999999999997 Tm (simulation values, not a live project export.) Tj ET
+BT /B 11 Tf .10 .16 .25 rg 1 0 0 1 49 547.3999999999996 Tm (Task 7\(a\) - Most protective management decision; change of assumptions \(2 marks\)) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 523.3999999999996 Tm (Most protective decision: prioritize a small, safe, end-to-end order flow and define strict Done gates) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 510.19999999999965 Tm (for payment idempotency and stock reservation before adding optional features. This places A and C ahead) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 496.99999999999966 Tm (of cosmetic checkout and analytics work. The Day 5 mock payment timeout exposed duplicate orders: a) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 483.79999999999967 Tm (feature could look fast while directly harming customers. Fixing the idempotency-key bug before) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 470.5999999999997 Tm (completing A on Day 8 protected the core journey, prevented unsafe payment retries and avoided downstream) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 457.3999999999997 Tm (reconciliation problems. By contrast, E's 3-point spillover did not prevent safe order creation or) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 444.1999999999997 Tm (fulfilment and was correctly left unfinished.) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 419.9999999999997 Tm (How the simulation changed delivery assumptions. Before Sprint 1 there was zero historical velocity.) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 406.7999999999997 Tm (Planning 24 points was a hypothesis, not a reliable promise. The prescribed replay achieved 21 Done) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 393.59999999999974 Tm (\(87.5%\), but C took 10 days and blocked on DBA and reviewer approvals; D returned for warehouse wording) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 380.39999999999975 Tm (changes on Day 7; E was unstarted. For Sprint 2, forecast using cautious observed throughput only as a) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 367.19999999999976 Tm (provisional guide, with explicit slack for gateway sandbox availability and integration testing.) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 353.9999999999998 Tm (Pre-approve schema/contracts during refinement, establish a backup reviewer and conduct a 30-minute) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 340.7999999999998 Tm (warehouse terminology review early. Track completion, WIP and blocker age, not story-point throughput) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 327.5999999999998 Tm (alone. Re-estimate work after team and scope changes rather than equating a new team to automatic doubled) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 314.3999999999998 Tm (velocity.) Tj ET
+BT /B 11 Tf .10 .16 .25 rg 1 0 0 1 49 290.1999999999998 Tm (Task 7\(b\) - Remaining scaled-delivery risks and ethical concern \(2 marks\)) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 266.1999999999998 Tm (Remaining risk Probability / impact Accountable mitigation and verification ) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 248.99999999999983 Tm (- - - ) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 231.79999999999984 Tm (Missing Alpha payment lead + Week 4 gateway availability High / critical Pair Alpha/Beta backend) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 218.59999999999985 Tm (engineers, document payment state machine, mock retries, verify sandbox timeout/decline/concurrent retry) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 205.39999999999986 Tm (cases, escalate outstanding charge-integrity failure immediately. ) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 188.19999999999987 Tm (Three regions with different tax, shipping and refund rules High / high Region configuration versions,) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 174.9999999999999 Tm (finance approval within 90-minute weekly stakeholder window; 3/3 regional acceptance suites and audited) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 161.7999999999999 Tm (refund limits. ) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 144.5999999999999 Tm (New Beta coordination and mismatched APIs Medium-high / high One backlog, cross-team contract tests,) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 131.39999999999992 Tm (schema versioning, shared CI and a weekly dependency review. ) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 114.19999999999992 Tm (Scanner hardware arriving only Week 5 High schedule / medium-high impact Simulators before gate, physical) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 100.99999999999991 Tm (device testing from Week 5, rollback to controlled manual picking only if explicitly approved and safe. ) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 83.79999999999991 Tm (Fixed festival deadline and unplanned spillover High / high WIP limits, realistic capacity reserve,) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 43 34 Tm (Session 10 | B.Tech AI&DS | Page 1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4299 >>
+stream
+.09 .24 .41 rg 40 783 515 40 re f
+BT /B 11 Tf 1 1 1 rg 1 0 0 1 51 802 Tm (SIMATS ENGINEERING | CSA10 SOFTWARE ENGINEERING) Tj ET
+BT /R 9 Tf 1 1 1 rg 1 0 0 1 51 787 Tm (SESSION 10 - LOGESHWARI V - 192524439) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 755 Tm (prioritize Must-haves, defer analytics/dashboard polish; do not hide incomplete stories or waive Done) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 741.8 Tm (checks. ) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 717.5999999999999 Tm (Ethical concern: privacy of synthetic customer/order data. Even 'test' datasets may contain copied real) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 704.3999999999999 Tm (addresses, contact information or payment metadata. Apply data minimization and explicit classification;) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 691.1999999999998 Tm (generate fully synthetic names, registration/order IDs, addresses and phone data; never use real card) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 677.9999999999998 Tm (numbers or CVV; mask sensitive fields in dashboards and logs; use scoped access with least-privilege) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 664.7999999999997 Tm (RBAC; encrypt at rest and in transit; use limited retention and automated deletion; audit support/finance) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 651.5999999999997 Tm (lookups. Require an automated CI check that scans logs/fixtures for card patterns, secrets and personal) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 638.3999999999996 Tm (data. If a violation occurs, disable access, purge the dataset under policy and investigate. Developer) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 625.1999999999996 Tm (workload ethics: avoid deadline-driven overtime as a substitute for removing scope; review load and) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 611.9999999999995 Tm (protect sustainable working hours.) Tj ET
+BT /B 11 Tf .10 .16 .25 rg 1 0 0 1 49 587.7999999999995 Tm (Task 7\(c\) - Empirical next steps for a live engineering team \(1 mark\)) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 563.7999999999995 Tm (1. Validate stakeholder expectations and three regional rule examples; record decisions/owners and the) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 550.5999999999995 Tm (90-minute-per-week engagement budget.) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 533.3999999999994 Tm (2. Import/confirm issues, dependencies and baseline estimates in the actual starter project tool; verify) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 520.1999999999994 Tm (access to repository, CI and synthetic test environment. Do not claim unrun tests or fabricated) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 506.9999999999994 Tm (screenshots.) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 489.7999999999994 Tm (3. Run a short proof-of-concept: persisted order -> atomic inventory reservation -> gateway mock timeout) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 476.5999999999994 Tm (+ duplicate retry -> tracking update; audit for zero duplicate payments or oversell.) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 459.3999999999994 Tm (4. After Week 4/5 gates, execute real sandbox and scanner test suites; validate security, privacy,) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 446.1999999999994 Tm (role-based access and rollback readiness across all three regions.) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 428.99999999999943 Tm (5. Compare actual Sprint 2 throughput/cycle time/blocked time against simulation \(21 points, 7.75d mean,) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 415.79999999999944 Tm (3 explicit waiting days\) and revise scope, risk register, WIP limits and release forecast with measured) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 402.59999999999945 Tm (results. No launch if high-severity payment, inventory, privacy or regional-refund defects remain.) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 378.39999999999947 Tm (Evidence boundary: This is a reasoned reflection based on the uploaded exercise and its prescribed) Tj ET
+BT /R 9.1 Tf .10 .16 .25 rg 1 0 0 1 49 365.1999999999995 Tm (scenario, not a claim of a real sprint, deployed system or approved stakeholder sign-off.) Tj ET
+BT /R 8 Tf .10 .16 .25 rg 1 0 0 1 43 34 Tm (Session 10 | B.Tech AI&DS | Page 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000400 00000 n 
+0000007056 00000 n 
+0000007190 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+11540
+%%EOF

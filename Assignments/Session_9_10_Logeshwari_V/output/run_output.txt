@@ -1,0 +1,5 @@
+PASS - scenario calculations and integration gates verified
+Sprint 1: 21/24 points Done (87.5%); spillover=3 points
+Cycle-time mean=7.75 days, explicit blocked=3 story-days
+Payment gate=W4; scanner gate=W5
+Files: output/sprint1_metrics.json, output/release_roadmap.csv, output/dependency_edges.csv

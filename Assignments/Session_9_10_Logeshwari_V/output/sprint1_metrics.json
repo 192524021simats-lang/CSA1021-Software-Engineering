@@ -1,0 +1,53 @@
+{
+  "student": {
+    "name": "Logeshwari V",
+    "register_no": "192524439",
+    "department": "B.Tech AI&DS"
+  },
+  "source": "Prescribed ten-event educational scenario, not real Jira execution",
+  "committed_points": 24,
+  "done_points": 21,
+  "spillover_points": 3,
+  "completion_percent": 87.5,
+  "cycle_days_inclusive": {
+    "A": 8,
+    "B": 6,
+    "C": 10,
+    "D": 7
+  },
+  "average_cycle_days": 7.75,
+  "blocked_days_explicit": {
+    "C_DBA_D2_D3": 2,
+    "C_reviewer_D8": 1
+  },
+  "blocked_total_story_days": 3,
+  "burndown_remaining_by_day_0_to_10": [
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    19,
+    19,
+    14,
+    11,
+    3
+  ],
+  "wip_end_of_day_1_to_10": [
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    2,
+    1,
+    0
+  ],
+  "gates": {
+    "payment_sandbox_week": 4,
+    "barcode_devices_week": 5
+  }
+}
